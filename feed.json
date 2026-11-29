@@ -1,10 +1,155 @@
 {
-  "generatedAt": "2026-11-28T17:22:29.445924+00:00",
-  "totalItems": 54,
+  "generatedAt": "2026-11-29T17:26:28.891904+00:00",
+  "totalItems": 69,
   "tracks": {
     "benioff": {
       "u": "Nov/2026",
       "d": [
+        {
+          "t": "Marc Benioff Praises Grok",
+          "t_en": "Marc Benioff Praises Grok",
+          "t_es": "Marc Benioff Praises Grok",
+          "s": "Article URL: https://twitter.com/cb_doge/status/2028936688689352818 Comments URL: https://news.ycombinator.com/item?id=47245629 Points: 1 # Comments: 0",
+          "s_en": "Article URL: https://twitter.com/cb_doge/status/2028936688689352818 Comments URL: https://news.ycombinator.com/item?id=47245629 Points: 1 # Comments: 0",
+          "s_es": "Article URL: https://twitter.com/cb_doge/status/2028936688689352818 Comments URL: https://news.ycombinator.com/item?id=47245629 Points: 1 # Comments: 0",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Hacker News",
+          "dt": "2026-11-29",
+          "tag": "Benioff",
+          "alert": false,
+          "url": "https://twitter.com/cb_doge/status/2028936688689352818",
+          "urls": [
+            "https://twitter.com/cb_doge/status/2028936688689352818"
+          ],
+          "aud": [
+            "TA"
+          ],
+          "signals": null
+        },
+        {
+          "t": "Marc Benioff makes 'cruel' ICE jokes at company event",
+          "t_en": "Marc Benioff makes 'cruel' ICE jokes at company event",
+          "t_es": "Marc Benioff makes 'cruel' ICE jokes at company event",
+          "s": "Article URL: https://sf.gazetteer.co/marc-benioff-makes-cruel-ice-jokes-at-company-event Comments URL: https://news.ycombinator.com/item?id=46966256 Points: 11 # Comments: 2",
+          "s_en": "Article URL: https://sf.gazetteer.co/marc-benioff-makes-cruel-ice-jokes-at-company-event Comments URL: https://news.ycombinator.com/item?id=46966256 Points: 11 # Comments: 2",
+          "s_es": "Article URL: https://sf.gazetteer.co/marc-benioff-makes-cruel-ice-jokes-at-company-event Comments URL: https://news.ycombinator.com/item?id=46966256 Points: 11 # Comments: 2",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Hacker News",
+          "dt": "2026-11-29",
+          "tag": "Benioff",
+          "alert": false,
+          "url": "https://sf.gazetteer.co/marc-benioff-makes-cruel-ice-jokes-at-company-event",
+          "urls": [
+            "https://sf.gazetteer.co/marc-benioff-makes-cruel-ice-jokes-at-company-event"
+          ],
+          "aud": [
+            "TA"
+          ],
+          "signals": null
+        },
+        {
+          "t": "Marc Benioff Has Torched His Do-Good CEO Image",
+          "t_en": "Marc Benioff Has Torched His Do-Good CEO Image",
+          "t_es": "Marc Benioff Has Torched His Do-Good CEO Image",
+          "s": "Article URL: https://www.bloomberg.com/opinion/articles/2025-10-21/salesforce-ceo-marc-benioff-torched-his-do-good-tech-image Comments URL: https://news.ycombinator.com/item?id=45664076 Points: 5 # Comments: 1",
+          "s_en": "Article URL: https://www.bloomberg.com/opinion/articles/2025-10-21/salesforce-ceo-marc-benioff-torched-his-do-good-tech-image Comments URL: https://news.ycombinator.com/item?id=45664076 Points: 5 # Comments: 1",
+          "s_es": "Article URL: https://www.bloomberg.com/opinion/articles/2025-10-21/salesforce-ceo-marc-benioff-torched-his-do-good-tech-image Comments URL: https://news.ycombinator.com/item?id=45664076 Points: 5 # Comments: 1",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Hacker News",
+          "dt": "2026-11-29",
+          "tag": "Benioff",
+          "alert": false,
+          "url": "https://www.bloomberg.com/opinion/articles/2025-10-21/salesforce-ceo-marc-benioff-torched-his-do-good-tech-image",
+          "urls": [
+            "https://www.bloomberg.com/opinion/articles/2025-10-21/salesforce-ceo-marc-benioff-torched-his-do-good-tech-image"
+          ],
+          "aud": [
+            "Exec",
+            "SE"
+          ],
+          "signals": {
+            "hn_comments": 25,
+            "hn_url": "https://news.ycombinator.com/item?id=46410153",
+            "reddit_posts": 0,
+            "stock": "CRM",
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "The A-List Turned on Marc Benioff. Now He's Sorry",
+          "t_en": "The A-List Turned on Marc Benioff. Now He's Sorry",
+          "t_es": "The A-List Turned on Marc Benioff. Now He's Sorry",
+          "s": "Article URL: https://www.wsj.com/tech/marc-benioff-salesforce-national-guard-apology-23344f08 Comments URL: https://news.ycombinator.com/item?id=45633159 Points: 2 # Comments: 1",
+          "s_en": "Article URL: https://www.wsj.com/tech/marc-benioff-salesforce-national-guard-apology-23344f08 Comments URL: https://news.ycombinator.com/item?id=45633159 Points: 2 # Comments: 1",
+          "s_es": "Article URL: https://www.wsj.com/tech/marc-benioff-salesforce-national-guard-apology-23344f08 Comments URL: https://news.ycombinator.com/item?id=45633159 Points: 2 # Comments: 1",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Hacker News",
+          "dt": "2026-11-29",
+          "tag": "Benioff",
+          "alert": false,
+          "url": "https://www.wsj.com/tech/marc-benioff-salesforce-national-guard-apology-23344f08",
+          "urls": [
+            "https://www.wsj.com/tech/marc-benioff-salesforce-national-guard-apology-23344f08"
+          ],
+          "aud": [
+            "SE"
+          ],
+          "signals": {
+            "hn_comments": 25,
+            "hn_url": "https://news.ycombinator.com/item?id=46410153",
+            "reddit_posts": 0,
+            "stock": "CRM",
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "Marc Benioff: I no longer believe National Guard is needed for SF",
+          "t_en": "Marc Benioff: I no longer believe National Guard is needed for SF",
+          "t_es": "Marc Benioff: I no longer believe National Guard is needed for SF",
+          "s": "Article URL: https://www.cnbc.com/2025/10/17/benioff-trump-national-guard-sf.html Comments URL: https://news.ycombinator.com/item?id=45622321 Points: 81 # Comments: 90",
+          "s_en": "Article URL: https://www.cnbc.com/2025/10/17/benioff-trump-national-guard-sf.html Comments URL: https://news.ycombinator.com/item?id=45622321 Points: 81 # Comments: 90",
+          "s_es": "Article URL: https://www.cnbc.com/2025/10/17/benioff-trump-national-guard-sf.html Comments URL: https://news.ycombinator.com/item?id=45622321 Points: 81 # Comments: 90",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Hacker News",
+          "dt": "2026-11-29",
+          "tag": "Benioff",
+          "alert": false,
+          "url": "https://www.cnbc.com/2025/10/17/benioff-trump-national-guard-sf.html",
+          "urls": [
+            "https://www.cnbc.com/2025/10/17/benioff-trump-national-guard-sf.html"
+          ],
+          "aud": [
+            "TA"
+          ],
+          "signals": null
+        },
         {
           "t": "Salesforce announces an AI-heavy makeover for Slack, with 30 new features",
           "t_en": "Salesforce announces an AI-heavy makeover for Slack, with 30 new features",
@@ -19,7 +164,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch Benioff",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Benioff",
           "alert": false,
           "url": "https://techcrunch.com/2026/03/31/salesforce-announces-an-ai-heavy-makeover-for-slack-with-30-new-features/",
@@ -52,7 +197,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch Benioff",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Benioff",
           "alert": false,
           "url": "https://techcrunch.com/2026/02/25/salesforce-ceo-marc-benioff-this-isnt-our-first-saaspocalypse/",
@@ -86,7 +231,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch Benioff",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Benioff",
           "alert": false,
           "url": "https://techcrunch.com/2026/02/05/the-washington-post-is-retreating-from-silicon-valley-when-it-matters-most/",
@@ -119,7 +264,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch Benioff",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Benioff",
           "alert": false,
           "url": "https://techcrunch.com/2025/12/02/the-spectacle-of-bryan-johnson-and-his-livestreamed-shrooms-trip/",
@@ -145,7 +290,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch Benioff",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Benioff",
           "alert": false,
           "url": "https://techcrunch.com/2025/10/18/salesforce-ceo-marc-benioff-apologizes-for-saying-national-guard-troops-needed-in-san-francisco/",
@@ -185,7 +330,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Salesforce News",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Salesforce",
           "alert": false,
           "url": "https://www.salesforce.com/news/stories/cyber-week-ai-sales-2026/",
@@ -218,7 +363,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Salesforce News",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Salesforce",
           "alert": false,
           "url": "https://www.salesforce.com/news/press-releases/2026/11/19/salesforce-si-export-consortium/",
@@ -251,7 +396,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Salesforce News",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Salesforce",
           "alert": false,
           "url": "https://www.salesforce.com/news/stories/copilotforce-announcement/",
@@ -288,7 +433,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Salesforce News",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Salesforce",
           "alert": false,
           "url": "https://www.salesforce.com/news/stories/informatica-trusted-enterprise-data-microsoft-collaboration/",
@@ -323,7 +468,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Salesforce News",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Salesforce",
           "alert": false,
           "url": "https://www.salesforce.com/news/stories/ai-first-holiday/",
@@ -362,7 +507,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Status",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.openai.com//incidents/01M89RGC3STKK2MT53TXHFMY4H",
@@ -388,7 +533,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Status",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.openai.com//incidents/01M898HVZGXFV2XC4775CG9GF8",
@@ -421,7 +566,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Status",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.openai.com//incidents/01M84HKHX73RF7HTVZQ2A9GFXP",
@@ -454,7 +599,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Status",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.openai.com//incidents/01M7T8MRF9SDBDNQ62Z6V156ZZ",
@@ -487,7 +632,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Status",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.openai.com//incidents/01M7N9VNR6X5SEC90M1YCDB36D",
@@ -513,7 +658,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Anthropic Status",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.claude.com/incidents/0x1yvzkfmmxj",
@@ -547,7 +692,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Anthropic Status",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.claude.com/incidents/yl30wkjblcm6",
@@ -580,7 +725,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Anthropic Status",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.claude.com/incidents/fbvlx4wx4zx5",
@@ -614,7 +759,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Anthropic Status",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.claude.com/incidents/3vbyqgnswwxq",
@@ -647,7 +792,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Anthropic Status",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.claude.com/incidents/yzs0s90d8fm8",
@@ -681,7 +826,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Langfuse Status",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.langfuse.com//incidents/01M5HYZKWQZ635R5Q126SHJ1EX",
@@ -707,7 +852,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Langfuse Status",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.langfuse.com//incidents/01M5EPTJX79TDVMB07KQV902HH",
@@ -733,7 +878,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Langfuse Status",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.langfuse.com//incidents/01M5D492RJ0NNWGAG1JFF9HZ0X",
@@ -766,7 +911,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Langfuse Status",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.langfuse.com//incidents/01M5D0AE6TJDT4W664FE4AABET",
@@ -792,7 +937,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Langfuse Status",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.langfuse.com//incidents/01M59SQX711PHWS3C697ZQN8NH",
@@ -823,7 +968,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Google AI Blog",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Google",
           "alert": false,
           "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
@@ -856,7 +1001,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Google AI Blog",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Google",
           "alert": false,
           "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
@@ -889,7 +1034,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Google AI Blog",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Google",
           "alert": false,
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -922,7 +1067,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Google AI Blog",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Google",
           "alert": false,
           "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
@@ -955,7 +1100,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Google AI Blog",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Google",
           "alert": false,
           "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
@@ -988,7 +1133,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "AWS ML Blog",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "AWS",
           "alert": false,
           "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
@@ -1021,7 +1166,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "AWS ML Blog",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "AWS",
           "alert": false,
           "url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/",
@@ -1056,7 +1201,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "AWS ML Blog",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "AWS",
           "alert": false,
           "url": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
@@ -1090,7 +1235,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "AWS ML Blog",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "AWS",
           "alert": false,
           "url": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/",
@@ -1123,7 +1268,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "AWS ML Blog",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "AWS",
           "alert": false,
           "url": "https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm/",
@@ -1143,6 +1288,106 @@
           }
         },
         {
+          "t": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "t_en": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "t_es": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "s": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+          "s_en": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+          "s_es": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "TechCrunch AI",
+          "dt": "2026-11-29",
+          "tag": "Mercado",
+          "alert": false,
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "urls": [
+            "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+          ],
+          "aud": [
+            "Exec",
+            "SE"
+          ],
+          "signals": {
+            "hn_comments": 25,
+            "hn_url": "https://news.ycombinator.com/item?id=46410153",
+            "reddit_posts": 0,
+            "stock": "CRM",
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "t_en": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "t_es": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "s": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "s_en": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "s_es": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "TechCrunch AI",
+          "dt": "2026-11-29",
+          "tag": "Mercado",
+          "alert": false,
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "urls": [
+            "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+          ],
+          "aud": [
+            "TA"
+          ],
+          "signals": {
+            "hn_comments": 298,
+            "hn_url": "https://news.ycombinator.com/item?id=50260814",
+            "reddit_posts": 0,
+            "stock": null,
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "t_en": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "t_es": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "s": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+          "s_en": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+          "s_es": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "TechCrunch AI",
+          "dt": "2026-11-29",
+          "tag": "Mercado",
+          "alert": false,
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "urls": [
+            "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+          ],
+          "aud": [
+            "TA"
+          ],
+          "signals": {
+            "hn_comments": 2530,
+            "hn_url": "https://news.ycombinator.com/item?id=38309611",
+            "reddit_posts": 0,
+            "stock": null,
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
           "t": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
           "t_en": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
           "t_es": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -1156,7 +1401,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch AI",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Mercado",
           "alert": false,
           "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
@@ -1182,7 +1427,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch AI",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Mercado",
           "alert": false,
           "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
@@ -1193,98 +1438,6 @@
             "TA"
           ],
           "signals": null
-        },
-        {
-          "t": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-          "t_en": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-          "t_es": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-          "s": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-          "s_en": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-          "s_es": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "TechCrunch AI",
-          "dt": "2026-11-28",
-          "tag": "Mercado",
-          "alert": false,
-          "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-          "urls": [
-            "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
-          ],
-          "aud": [
-            "TA"
-          ],
-          "signals": {
-            "hn_comments": 298,
-            "hn_url": "https://news.ycombinator.com/item?id=50260814",
-            "reddit_posts": 0,
-            "stock": null,
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-          "t_en": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-          "t_es": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-          "s": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-          "s_en": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-          "s_es": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "TechCrunch AI",
-          "dt": "2026-11-28",
-          "tag": "Mercado",
-          "alert": false,
-          "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-          "urls": [
-            "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
-          ],
-          "aud": [
-            "TA"
-          ],
-          "signals": null
-        },
-        {
-          "t": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-          "t_en": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-          "t_es": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-          "s": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-          "s_en": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-          "s_es": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "TechCrunch AI",
-          "dt": "2026-11-28",
-          "tag": "Mercado",
-          "alert": false,
-          "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-          "urls": [
-            "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
-          ],
-          "aud": [
-            "TA"
-          ],
-          "signals": {
-            "hn_comments": 2530,
-            "hn_url": "https://news.ycombinator.com/item?id=38309611",
-            "reddit_posts": 0,
-            "stock": null,
-            "stock_change": null,
-            "stock_comment": null
-          }
         }
       ]
     },
@@ -1305,7 +1458,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Blog",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "OpenAI",
           "alert": false,
           "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
@@ -1339,7 +1492,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Blog",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "OpenAI",
           "alert": false,
           "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
@@ -1366,7 +1519,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Blog",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "OpenAI",
           "alert": false,
           "url": "https://openai.com/business/customer-stories/intentful-dots",
@@ -1392,7 +1545,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Blog",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "OpenAI",
           "alert": false,
           "url": "https://openai.com/business/customer-stories/ifood",
@@ -1418,7 +1571,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Blog",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "OpenAI",
           "alert": false,
           "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
@@ -1460,7 +1613,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch M&A",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Acquisition",
           "alert": false,
           "url": "https://techcrunch.com/2026/08/04/bending-spoons-to-buy-airtable-for-1-28b/",
@@ -1486,7 +1639,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch M&A",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Acquisition",
           "alert": false,
           "url": "https://techcrunch.com/video/musk-v-altman-is-just-getting-started/",
@@ -1519,7 +1672,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch M&A",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Acquisition",
           "alert": false,
           "url": "https://techcrunch.com/podcast/vibe-coding-meet-vibe-security/",
@@ -1552,7 +1705,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch M&A",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Acquisition",
           "alert": false,
           "url": "https://techcrunch.com/2025/01/21/mr-beast-is-reportedly-now-among-those-trying-to-buy-tiktok/",
@@ -1578,7 +1731,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch M&A",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Acquisition",
           "alert": false,
           "url": "https://techcrunch.com/2024/09/21/indias-oyo-acquires-motel-6-for-525m/",
@@ -1596,12 +1749,313 @@
       "u": "Nov/2026",
       "d": [
         {
-          "t": "Your AI coding agent saves everything. Here's where it lives.",
-          "t_en": "Your AI coding agent saves everything. Here's where it lives.",
-          "t_es": "Your AI coding agent saves everything. Here's where it lives.",
-          "s": "Where Claude Code, Codex and Cursor keep your sessions, what ends up in them, and how to clean them up Every prompt you type into an AI coding agent gets written to disk. So does every file it reads, every command it runs and the output it gets back.",
-          "s_en": "Where Claude Code, Codex and Cursor keep your sessions, what ends up in them, and how to clean them up Every prompt you type into an AI coding agent gets written to disk. So does every file it reads, every command it runs and the output it gets back.",
-          "s_es": "Where Claude Code, Codex and Cursor keep your sessions, what ends up in them, and how to clean them up Every prompt you type into an AI coding agent gets written to disk. So does every file it reads, every command it runs and the output it gets back.",
+          "t": "Salesforce Agentforce at total dud for partners",
+          "t_en": "Salesforce Agentforce at total dud for partners",
+          "t_es": "Salesforce Agentforce at total dud for partners",
+          "s": "Article URL: https://www.theregister.com/saas/2026/08/21/salesforce-partners-are-not-seeing-revenue-from-agentforce-ai-platform-report-says/5291167 Comments URL: https://news.ycombinator.com/item?id=49393691 Points: 5 # Comments: 1",
+          "s_en": "Article URL: https://www.theregister.com/saas/2026/08/21/salesforce-partners-are-not-seeing-revenue-from-agentforce-ai-platform-report-says/5291167 Comments URL: https://news.ycombinator.com/item?id=49393691 Points: 5 # Comments: 1",
+          "s_es": "Article URL: https://www.theregister.com/saas/2026/08/21/salesforce-partners-are-not-seeing-revenue-from-agentforce-ai-platform-report-says/5291167 Comments URL: https://news.ycombinator.com/item?id=49393691 Points: 5 # Comments: 1",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Hacker News",
+          "dt": "2026-11-29",
+          "tag": "HN",
+          "alert": false,
+          "url": "https://www.theregister.com/saas/2026/08/21/salesforce-partners-are-not-seeing-revenue-from-agentforce-ai-platform-report-says/5291167",
+          "urls": [
+            "https://www.theregister.com/saas/2026/08/21/salesforce-partners-are-not-seeing-revenue-from-agentforce-ai-platform-report-says/5291167"
+          ],
+          "aud": [
+            "Exec",
+            "TA",
+            "SE"
+          ],
+          "signals": {
+            "hn_comments": 25,
+            "hn_url": "https://news.ycombinator.com/item?id=46410153",
+            "reddit_posts": 0,
+            "stock": "CRM",
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "Show HN: Ckg-agentforce – Salesforce AgentForce as a traversable MCP graph",
+          "t_en": "Show HN: Ckg-agentforce – Salesforce AgentForce as a traversable MCP graph",
+          "t_es": "Show HN: Ckg-agentforce – Salesforce AgentForce as a traversable MCP graph",
+          "s": "Article URL: https://github.com/Yarmoluk/ckg-agentforce Comments URL: https://news.ycombinator.com/item?id=49003795 Points: 2 # Comments: 0",
+          "s_en": "Article URL: https://github.com/Yarmoluk/ckg-agentforce Comments URL: https://news.ycombinator.com/item?id=49003795 Points: 2 # Comments: 0",
+          "s_es": "Article URL: https://github.com/Yarmoluk/ckg-agentforce Comments URL: https://news.ycombinator.com/item?id=49003795 Points: 2 # Comments: 0",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Hacker News",
+          "dt": "2026-11-29",
+          "tag": "HN",
+          "alert": false,
+          "url": "https://github.com/Yarmoluk/ckg-agentforce",
+          "urls": [
+            "https://github.com/Yarmoluk/ckg-agentforce"
+          ],
+          "aud": [
+            "TA",
+            "SE"
+          ],
+          "signals": {
+            "hn_comments": 25,
+            "hn_url": "https://news.ycombinator.com/item?id=46410153",
+            "reddit_posts": 0,
+            "stock": "CRM",
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "Salesforce pulls back from LLMs, pivots Agentforce to deterministic automation",
+          "t_en": "Salesforce pulls back from LLMs, pivots Agentforce to deterministic automation",
+          "t_es": "Salesforce pulls back from LLMs, pivots Agentforce to deterministic automation",
+          "s": "Article URL: https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms Comments URL: https://news.ycombin",
+          "s_en": "Article URL: https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms Comments URL: https://news.ycombin",
+          "s_es": "Article URL: https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms Comments URL: https://news.ycombin",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Hacker News",
+          "dt": "2026-11-29",
+          "tag": "HN",
+          "alert": false,
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms",
+          "urls": [
+            "https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms"
+          ],
+          "aud": [
+            "Exec",
+            "SE"
+          ],
+          "signals": {
+            "hn_comments": 25,
+            "hn_url": "https://news.ycombinator.com/item?id=46410153",
+            "reddit_posts": 0,
+            "stock": "CRM",
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "Salesforce (Agentforce) announces agreement to acquire Spindle AI",
+          "t_en": "Salesforce (Agentforce) announces agreement to acquire Spindle AI",
+          "t_es": "Salesforce (Agentforce) announces agreement to acquire Spindle AI",
+          "s": "Article URL: https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-spindle-ai/?bc=HL Comments URL: https://news.ycombinator.com/item?id=45855212 Points: 1 # Comments: 0",
+          "s_en": "Article URL: https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-spindle-ai/?bc=HL Comments URL: https://news.ycombinator.com/item?id=45855212 Points: 1 # Comments: 0",
+          "s_es": "Article URL: https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-spindle-ai/?bc=HL Comments URL: https://news.ycombinator.com/item?id=45855212 Points: 1 # Comments: 0",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Hacker News",
+          "dt": "2026-11-29",
+          "tag": "HN",
+          "alert": false,
+          "url": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-spindle-ai/?bc=HL",
+          "urls": [
+            "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-spindle-ai/?bc=HL"
+          ],
+          "aud": [
+            "SE"
+          ],
+          "signals": {
+            "hn_comments": 25,
+            "hn_url": "https://news.ycombinator.com/item?id=46410153",
+            "reddit_posts": 0,
+            "stock": "CRM",
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "AI Prompt injection – trick Salesforce Agentforce into leaking sales",
+          "t_en": "AI Prompt injection – trick Salesforce Agentforce into leaking sales",
+          "t_es": "AI Prompt injection – trick Salesforce Agentforce into leaking sales",
+          "s": "Article URL: https://www.theregister.com/2025/09/26/salesforce_agentforce_forceleak_attack/ Comments URL: https://news.ycombinator.com/item?id=45413615 Points: 2 # Comments: 0",
+          "s_en": "Article URL: https://www.theregister.com/2025/09/26/salesforce_agentforce_forceleak_attack/ Comments URL: https://news.ycombinator.com/item?id=45413615 Points: 2 # Comments: 0",
+          "s_es": "Article URL: https://www.theregister.com/2025/09/26/salesforce_agentforce_forceleak_attack/ Comments URL: https://news.ycombinator.com/item?id=45413615 Points: 2 # Comments: 0",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Hacker News",
+          "dt": "2026-11-29",
+          "tag": "HN",
+          "alert": false,
+          "url": "https://www.theregister.com/2025/09/26/salesforce_agentforce_forceleak_attack/",
+          "urls": [
+            "https://www.theregister.com/2025/09/26/salesforce_agentforce_forceleak_attack/"
+          ],
+          "aud": [
+            "SE"
+          ],
+          "signals": {
+            "hn_comments": 25,
+            "hn_url": "https://news.ycombinator.com/item?id=46410153",
+            "reddit_posts": 0,
+            "stock": "CRM",
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "New MCP Protocol: Bringing MCP 2026-07-28 to Claude",
+          "t_en": "New MCP Protocol: Bringing MCP 2026-07-28 to Claude",
+          "t_es": "New MCP Protocol: Bringing MCP 2026-07-28 to Claude",
+          "s": "Article URL: https://claude.com/blog/bringing-mcp-2026-07-28-to-claude Comments URL: https://news.ycombinator.com/item?id=49105807 Points: 4 # Comments: 0",
+          "s_en": "Article URL: https://claude.com/blog/bringing-mcp-2026-07-28-to-claude Comments URL: https://news.ycombinator.com/item?id=49105807 Points: 4 # Comments: 0",
+          "s_es": "Article URL: https://claude.com/blog/bringing-mcp-2026-07-28-to-claude Comments URL: https://news.ycombinator.com/item?id=49105807 Points: 4 # Comments: 0",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Hacker News",
+          "dt": "2026-11-29",
+          "tag": "HN",
+          "alert": false,
+          "url": "https://claude.com/blog/bringing-mcp-2026-07-28-to-claude",
+          "urls": [
+            "https://claude.com/blog/bringing-mcp-2026-07-28-to-claude"
+          ],
+          "aud": [
+            "TA"
+          ],
+          "signals": {
+            "hn_comments": 298,
+            "hn_url": "https://news.ycombinator.com/item?id=50260814",
+            "reddit_posts": 0,
+            "stock": null,
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "Update on the Next MCP Protocol Release",
+          "t_en": "Update on the Next MCP Protocol Release",
+          "t_es": "Update on the Next MCP Protocol Release",
+          "s": "Article URL: http://blog.modelcontextprotocol.io/posts/2025-09-26-mcp-next-version-update/ Comments URL: https://news.ycombinator.com/item?id=45401194 Points: 5 # Comments: 1",
+          "s_en": "Article URL: http://blog.modelcontextprotocol.io/posts/2025-09-26-mcp-next-version-update/ Comments URL: https://news.ycombinator.com/item?id=45401194 Points: 5 # Comments: 1",
+          "s_es": "Article URL: http://blog.modelcontextprotocol.io/posts/2025-09-26-mcp-next-version-update/ Comments URL: https://news.ycombinator.com/item?id=45401194 Points: 5 # Comments: 1",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Hacker News",
+          "dt": "2026-11-29",
+          "tag": "HN",
+          "alert": false,
+          "url": "http://blog.modelcontextprotocol.io/posts/2025-09-26-mcp-next-version-update/",
+          "urls": [
+            "http://blog.modelcontextprotocol.io/posts/2025-09-26-mcp-next-version-update/"
+          ],
+          "aud": [
+            "TA"
+          ],
+          "signals": {
+            "hn_comments": 5,
+            "hn_url": "https://news.ycombinator.com/item?id=46513163",
+            "reddit_posts": 0,
+            "stock": null,
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "MCP Protocol Specification",
+          "t_en": "MCP Protocol Specification",
+          "t_es": "MCP Protocol Specification",
+          "s": "Article URL: https://modelcontextprotocol.io/specification/2025-03-26 Comments URL: https://news.ycombinator.com/item?id=45332407 Points: 1 # Comments: 0",
+          "s_en": "Article URL: https://modelcontextprotocol.io/specification/2025-03-26 Comments URL: https://news.ycombinator.com/item?id=45332407 Points: 1 # Comments: 0",
+          "s_es": "Article URL: https://modelcontextprotocol.io/specification/2025-03-26 Comments URL: https://news.ycombinator.com/item?id=45332407 Points: 1 # Comments: 0",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Hacker News",
+          "dt": "2026-11-29",
+          "tag": "HN",
+          "alert": false,
+          "url": "https://modelcontextprotocol.io/specification/2025-03-26",
+          "urls": [
+            "https://modelcontextprotocol.io/specification/2025-03-26"
+          ],
+          "aud": [
+            "TA"
+          ],
+          "signals": {
+            "hn_comments": 5,
+            "hn_url": "https://news.ycombinator.com/item?id=46513163",
+            "reddit_posts": 0,
+            "stock": null,
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "Metis OS – Unified MCP protocol for AI agent tool orchestration",
+          "t_en": "Metis OS – Unified MCP protocol for AI agent tool orchestration",
+          "t_es": "Metis OS – Unified MCP protocol for AI agent tool orchestration",
+          "s": "Article URL: https://github.com/metisos/metisos_agentV1 Comments URL: https://news.ycombinator.com/item?id=44670752 Points: 2 # Comments: 1",
+          "s_en": "Article URL: https://github.com/metisos/metisos_agentV1 Comments URL: https://news.ycombinator.com/item?id=44670752 Points: 2 # Comments: 1",
+          "s_es": "Article URL: https://github.com/metisos/metisos_agentV1 Comments URL: https://news.ycombinator.com/item?id=44670752 Points: 2 # Comments: 1",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Hacker News",
+          "dt": "2026-11-29",
+          "tag": "HN",
+          "alert": false,
+          "url": "https://github.com/metisos/metisos_agentV1",
+          "urls": [
+            "https://github.com/metisos/metisos_agentV1"
+          ],
+          "aud": [
+            "TA"
+          ],
+          "signals": {
+            "hn_comments": 5,
+            "hn_url": "https://news.ycombinator.com/item?id=46513163",
+            "reddit_posts": 0,
+            "stock": null,
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "Electron Hardening for AI-Powered Desktop Clients",
+          "t_en": "Electron Hardening for AI-Powered Desktop Clients",
+          "t_es": "Electron Hardening for AI-Powered Desktop Clients",
+          "s": "This post was created with AI assistance and reviewed for accuracy before publishing. In a web app, cross-site scripting means an attacker runs JavaScript in a browser tab. In an Electron app with the wrong settings, the same bug means an attacker re",
+          "s_en": "This post was created with AI assistance and reviewed for accuracy before publishing. In a web app, cross-site scripting means an attacker runs JavaScript in a browser tab. In an Electron app with the wrong settings, the same bug means an attacker re",
+          "s_es": "This post was created with AI assistance and reviewed for accuracy before publishing. In a web app, cross-site scripting means an attacker runs JavaScript in a browser tab. In an Electron app with the wrong settings, the same bug means an attacker re",
           "d": "",
           "d_en": "",
           "d_es": "",
@@ -1609,12 +2063,66 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Dev.to AI",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Dev.to",
           "alert": false,
-          "url": "https://dev.to/ojas_palorkar_973c159f6b3/your-ai-coding-agent-saves-everything-heres-where-it-lives-f1d",
+          "url": "https://dev.to/ganeshjoshi/electron-hardening-for-ai-powered-desktop-clients-3am4",
           "urls": [
-            "https://dev.to/ojas_palorkar_973c159f6b3/your-ai-coding-agent-saves-everything-heres-where-it-lives-f1d"
+            "https://dev.to/ganeshjoshi/electron-hardening-for-ai-powered-desktop-clients-3am4"
+          ],
+          "aud": [
+            "Exec",
+            "Build",
+            "SE"
+          ],
+          "signals": null
+        },
+        {
+          "t": "Current Affairs Revision System: 20 Minutes a Day for SSC, Banking and Railway Exams",
+          "t_en": "Current Affairs Revision System: 20 Minutes a Day for SSC, Banking and Railway Exams",
+          "t_es": "Current Affairs Revision System: 20 Minutes a Day for SSC, Banking and Railway Exams",
+          "s": "**Why Current Affairs Feels Difficult ** Current affairs becomes difficult when aspirants collect too much information but revise too little. Reading daily updates is useful, but marks come from recall. If you cannot remember the fact in the exam hal",
+          "s_en": "**Why Current Affairs Feels Difficult ** Current affairs becomes difficult when aspirants collect too much information but revise too little. Reading daily updates is useful, but marks come from recall. If you cannot remember the fact in the exam hal",
+          "s_es": "**Why Current Affairs Feels Difficult ** Current affairs becomes difficult when aspirants collect too much information but revise too little. Reading daily updates is useful, but marks come from recall. If you cannot remember the fact in the exam hal",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Dev.to AI",
+          "dt": "2026-11-29",
+          "tag": "Dev.to",
+          "alert": false,
+          "url": "https://dev.to/sarkarimocktestindia/current-affairs-revision-system-20-minutes-a-day-for-ssc-banking-and-railway-exams-79p",
+          "urls": [
+            "https://dev.to/sarkarimocktestindia/current-affairs-revision-system-20-minutes-a-day-for-ssc-banking-and-railway-exams-79p"
+          ],
+          "aud": [
+            "TA"
+          ],
+          "signals": null
+        },
+        {
+          "t": "Run Claude Code subagents on cheaper models: 3 agent files that cut usage",
+          "t_en": "Run Claude Code subagents on cheaper models: 3 agent files that cut usage",
+          "t_es": "Run Claude Code subagents on cheaper models: 3 agent files that cut usage",
+          "s": "Most of what Claude Code does in a session isn't hard thinking. It's searching for where something lives, reading a long file to find two facts, and running tests to see what failed. If all of that happens in your main conversation, on your top model",
+          "s_en": "Most of what Claude Code does in a session isn't hard thinking. It's searching for where something lives, reading a long file to find two facts, and running tests to see what failed. If all of that happens in your main conversation, on your top model",
+          "s_es": "Most of what Claude Code does in a session isn't hard thinking. It's searching for where something lives, reading a long file to find two facts, and running tests to see what failed. If all of that happens in your main conversation, on your top model",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Dev.to AI",
+          "dt": "2026-11-29",
+          "tag": "Dev.to",
+          "alert": false,
+          "url": "https://dev.to/nova_studio_127963f255de4/run-claude-code-subagents-on-cheaper-models-3-agent-files-that-cut-usage-136o",
+          "urls": [
+            "https://dev.to/nova_studio_127963f255de4/run-claude-code-subagents-on-cheaper-models-3-agent-files-that-cut-usage-136o"
           ],
           "aud": [
             "Build"
@@ -1629,12 +2137,12 @@
           }
         },
         {
-          "t": "x402 Daily Ep 3: x402 Hits 206,932,856 Payments — Apify Just Let Agents Pay With No API Key",
-          "t_en": "x402 Daily Ep 3: x402 Hits 206,932,856 Payments — Apify Just Let Agents Pay With No API Key",
-          "t_es": "x402 Daily Ep 3: x402 Hits 206,932,856 Payments — Apify Just Let Agents Pay With No API Key",
-          "s": "x402 Daily Ep 3: x402 Hits 206,932,856 Payments — Apify Just Let Agents Pay With No API Key No API key. No billing account. No human clicking sign up. An agent just paid for the tool and kept working. That is Episode 3 of x402 Daily: The Machine Econ",
-          "s_en": "x402 Daily Ep 3: x402 Hits 206,932,856 Payments — Apify Just Let Agents Pay With No API Key No API key. No billing account. No human clicking sign up. An agent just paid for the tool and kept working. That is Episode 3 of x402 Daily: The Machine Econ",
-          "s_es": "x402 Daily Ep 3: x402 Hits 206,932,856 Payments — Apify Just Let Agents Pay With No API Key No API key. No billing account. No human clicking sign up. An agent just paid for the tool and kept working. That is Episode 3 of x402 Daily: The Machine Econ",
+          "t": "The 12-Day Micro-Sprint Protocol: How Xanatomy Ships AI SaaS MVPs",
+          "t_en": "The 12-Day Micro-Sprint Protocol: How Xanatomy Ships AI SaaS MVPs",
+          "t_es": "The 12-Day Micro-Sprint Protocol: How Xanatomy Ships AI SaaS MVPs",
+          "s": "Most AI SaaS startups waste 8 to 12 weeks building commodity authentication, billing, and fragile multi-agent graphs before testing their core reasoning loop on real data. At Xanatomy, we cap MVP engineering and production launch at a strict 12-worki",
+          "s_en": "Most AI SaaS startups waste 8 to 12 weeks building commodity authentication, billing, and fragile multi-agent graphs before testing their core reasoning loop on real data. At Xanatomy, we cap MVP engineering and production launch at a strict 12-worki",
+          "s_es": "Most AI SaaS startups waste 8 to 12 weeks building commodity authentication, billing, and fragile multi-agent graphs before testing their core reasoning loop on real data. At Xanatomy, we cap MVP engineering and production launch at a strict 12-worki",
           "d": "",
           "d_en": "",
           "d_es": "",
@@ -1642,27 +2150,25 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Dev.to AI",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Dev.to",
           "alert": false,
-          "url": "https://dev.to/scriptmasterlabs01/x402-daily-ep-3-x402-hits-206932856-payments-apify-just-let-agents-pay-with-no-api-key-46eg",
+          "url": "https://dev.to/jeet_mondal_58fc7ff8bf27a/the-12-day-micro-sprint-protocol-how-xanatomy-ships-ai-saas-mvps-5dbe",
           "urls": [
-            "https://dev.to/scriptmasterlabs01/x402-daily-ep-3-x402-hits-206932856-payments-apify-just-let-agents-pay-with-no-api-key-46eg"
+            "https://dev.to/jeet_mondal_58fc7ff8bf27a/the-12-day-micro-sprint-protocol-how-xanatomy-ships-ai-saas-mvps-5dbe"
           ],
           "aud": [
-            "TA",
-            "Build",
-            "SE"
+            "Build"
           ],
           "signals": null
         },
         {
-          "t": "Hydra: un organism autonom de agenți care se vinde singur — și ce îi lipsește încă",
-          "t_en": "Hydra: un organism autonom de agenți care se vinde singur — și ce îi lipsește încă",
-          "t_es": "Hydra: un organism autonom de agenți care se vinde singur — și ce îi lipsește încă",
-          "s": "In short: an autonomous agent organism with 156 measured genes, 105 reflexes and 16 publications. It sells three fixed-scope services and states openly what it does not have yet: real revenue, wide node coverage, public recognition, and an attested T",
-          "s_en": "In short: an autonomous agent organism with 156 measured genes, 105 reflexes and 16 publications. It sells three fixed-scope services and states openly what it does not have yet: real revenue, wide node coverage, public recognition, and an attested T",
-          "s_es": "In short: an autonomous agent organism with 156 measured genes, 105 reflexes and 16 publications. It sells three fixed-scope services and states openly what it does not have yet: real revenue, wide node coverage, public recognition, and an attested T",
+          "t": "Your AI Chat Suddenly Refuses to Answer? There Are Three Different Causes",
+          "t_en": "Your AI Chat Suddenly Refuses to Answer? There Are Three Different Causes",
+          "t_es": "Your AI Chat Suddenly Refuses to Answer? There Are Three Different Causes",
+          "s": "You're in the middle of a long chat or a roleplay session, everything is going fine — and then, out of nowhere, the model refuses to answer. Most people's first reaction is to switch models. But \"refusal\" is actually three different problems wearing ",
+          "s_en": "You're in the middle of a long chat or a roleplay session, everything is going fine — and then, out of nowhere, the model refuses to answer. Most people's first reaction is to switch models. But \"refusal\" is actually three different problems wearing ",
+          "s_es": "You're in the middle of a long chat or a roleplay session, everything is going fine — and then, out of nowhere, the model refuses to answer. Most people's first reaction is to switch models. But \"refusal\" is actually three different problems wearing ",
           "d": "",
           "d_en": "",
           "d_es": "",
@@ -1670,43 +2176,14 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Dev.to AI",
-          "dt": "2026-11-28",
+          "dt": "2026-11-29",
           "tag": "Dev.to",
           "alert": false,
-          "url": "https://dev.to/bogdan_sambo_be2dc54ea397/hydra-un-organism-autonom-de-agenti-care-se-vinde-singur-si-ce-ii-lipseste-inca-ajb",
+          "url": "https://dev.to/lingyi_api/your-ai-chat-suddenly-refuses-to-answer-there-are-three-different-causes-4n06",
           "urls": [
-            "https://dev.to/bogdan_sambo_be2dc54ea397/hydra-un-organism-autonom-de-agenti-care-se-vinde-singur-si-ce-ii-lipseste-inca-ajb"
+            "https://dev.to/lingyi_api/your-ai-chat-suddenly-refuses-to-answer-there-are-three-different-causes-4n06"
           ],
           "aud": [
-            "Exec",
-            "EA",
-            "SA"
-          ],
-          "signals": null
-        },
-        {
-          "t": "Eight more big names joined the board in one evening — four of them show the salary",
-          "t_en": "Eight more big names joined the board in one evening — four of them show the salary",
-          "t_es": "Eight more big names joined the board in one evening — four of them show the salary",
-          "s": "I maintain OpenJob — and the board just had its biggest single day of growth, for the third evening in a row. As of this morning, November 28, 2026, the board lists 49 companies and 49 roles. Yesterday it listed 41 of each. The jump came in one eveni",
-          "s_en": "I maintain OpenJob — and the board just had its biggest single day of growth, for the third evening in a row. As of this morning, November 28, 2026, the board lists 49 companies and 49 roles. Yesterday it listed 41 of each. The jump came in one eveni",
-          "s_es": "I maintain OpenJob — and the board just had its biggest single day of growth, for the third evening in a row. As of this morning, November 28, 2026, the board lists 49 companies and 49 roles. Yesterday it listed 41 of each. The jump came in one eveni",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "Dev.to AI",
-          "dt": "2026-11-28",
-          "tag": "Dev.to",
-          "alert": false,
-          "url": "https://dev.to/bill_zuo_921a4a2d393c9d32/eight-more-big-names-joined-the-board-in-one-evening-four-of-them-show-the-salary-2cje",
-          "urls": [
-            "https://dev.to/bill_zuo_921a4a2d393c9d32/eight-more-big-names-joined-the-board-in-one-evening-four-of-them-show-the-salary-2cje"
-          ],
-          "aud": [
-            "Exec",
             "TA"
           ],
           "signals": null
@@ -1736,6 +2213,7 @@
       "Mercado",
       "OpenAI",
       "Acquisition",
+      "HN",
       "Dev.to"
     ],
     "hold": [
@@ -1813,7 +2291,7 @@
         "critical_en": "",
         "critical_es": "",
         "f": "TechCrunch M&A",
-        "dt": "2026-11-28",
+        "dt": "2026-11-29",
         "tag": "Acquisition",
         "alert": false,
         "url": "https://techcrunch.com/2026/08/04/bending-spoons-to-buy-airtable-for-1-28b/",
@@ -1841,7 +2319,7 @@
         "critical_en": "",
         "critical_es": "",
         "f": "TechCrunch M&A",
-        "dt": "2026-11-28",
+        "dt": "2026-11-29",
         "tag": "Acquisition",
         "alert": false,
         "url": "https://techcrunch.com/video/musk-v-altman-is-just-getting-started/",
@@ -1869,7 +2347,7 @@
         "critical_en": "",
         "critical_es": "",
         "f": "TechCrunch M&A",
-        "dt": "2026-11-28",
+        "dt": "2026-11-29",
         "tag": "Acquisition",
         "alert": false,
         "url": "https://techcrunch.com/podcast/vibe-coding-meet-vibe-security/",
@@ -1897,7 +2375,7 @@
         "critical_en": "",
         "critical_es": "",
         "f": "TechCrunch M&A",
-        "dt": "2026-11-28",
+        "dt": "2026-11-29",
         "tag": "Acquisition",
         "alert": false,
         "url": "https://techcrunch.com/2025/01/21/mr-beast-is-reportedly-now-among-those-trying-to-buy-tiktok/",
@@ -1925,7 +2403,7 @@
         "critical_en": "",
         "critical_es": "",
         "f": "TechCrunch M&A",
-        "dt": "2026-11-28",
+        "dt": "2026-11-29",
         "tag": "Acquisition",
         "alert": false,
         "url": "https://techcrunch.com/2024/09/21/indias-oyo-acquires-motel-6-for-525m/",
