@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T22:30:30.717557+00:00",
-  "totalItems": 65,
+  "generatedAt": "2026-12-08T21:09:22.368166+00:00",
+  "totalItems": 54,
   "tracks": {
     "benioff": {
       "u": "Dez/2026",
@@ -19,7 +19,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch Benioff",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Benioff",
           "alert": false,
           "url": "https://techcrunch.com/2026/03/31/salesforce-announces-an-ai-heavy-makeover-for-slack-with-30-new-features/",
@@ -52,7 +52,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch Benioff",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Benioff",
           "alert": false,
           "url": "https://techcrunch.com/2026/02/25/salesforce-ceo-marc-benioff-this-isnt-our-first-saaspocalypse/",
@@ -86,7 +86,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch Benioff",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Benioff",
           "alert": false,
           "url": "https://techcrunch.com/2026/02/05/the-washington-post-is-retreating-from-silicon-valley-when-it-matters-most/",
@@ -119,7 +119,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch Benioff",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Benioff",
           "alert": false,
           "url": "https://techcrunch.com/2025/12/02/the-spectacle-of-bryan-johnson-and-his-livestreamed-shrooms-trip/",
@@ -145,7 +145,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch Benioff",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Benioff",
           "alert": false,
           "url": "https://techcrunch.com/2025/10/18/salesforce-ceo-marc-benioff-apologizes-for-saying-national-guard-troops-needed-in-san-francisco/",
@@ -172,6 +172,66 @@
       "u": "Dez/2026",
       "d": [
         {
+          "t": "SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce, to Modernize Small Business Marketplace Experiences",
+          "t_en": "SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce, to Modernize Small Business Marketplace Experiences",
+          "t_es": "SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce, to Modernize Small Business Marketplace Experiences",
+          "s": "",
+          "s_en": "",
+          "s_es": "",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Salesforce News",
+          "dt": "2026-12-08",
+          "tag": "Salesforce",
+          "alert": false,
+          "url": "https://www.salesforce.com/news/linked-content/smallbusinessloans-launches-alto-an-ai-agent-powered-by-salesforce-to-modernize-small-business-marketplace-experiences/",
+          "urls": [
+            "https://www.salesforce.com/news/linked-content/smallbusinessloans-launches-alto-an-ai-agent-powered-by-salesforce-to-modernize-small-business-marketplace-experiences/"
+          ],
+          "aud": [
+            "SE"
+          ],
+          "signals": {
+            "hn_comments": 25,
+            "hn_url": "https://news.ycombinator.com/item?id=46410153",
+            "reddit_posts": 0,
+            "stock": "CRM",
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "SMB Leaders Say AI Helps Them Stay Competitive and Lean, Even as 54% Lack In-House Agent-Building Expertise",
+          "t_en": "SMB Leaders Say AI Helps Them Stay Competitive and Lean, Even as 54% Lack In-House Agent-Building Expertise",
+          "t_es": "SMB Leaders Say AI Helps Them Stay Competitive and Lean, Even as 54% Lack In-House Agent-Building Expertise",
+          "s": "A survey of 3,100 SMB leaders across 18 markets finds most say AI lets their small teams do more, and 89% expect to increase their AI investment.",
+          "s_en": "A survey of 3,100 SMB leaders across 18 markets finds most say AI lets their small teams do more, and 89% expect to increase their AI investment.",
+          "s_es": "A survey of 3,100 SMB leaders across 18 markets finds most say AI lets their small teams do more, and 89% expect to increase their AI investment.",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Salesforce News",
+          "dt": "2026-12-08",
+          "tag": "Salesforce",
+          "alert": false,
+          "url": "https://www.salesforce.com/news/stories/smb-ai-trends/",
+          "urls": [
+            "https://www.salesforce.com/news/stories/smb-ai-trends/"
+          ],
+          "aud": [
+            "Exec",
+            "Build"
+          ],
+          "signals": null
+        },
+        {
           "t": "Ask (a Trailblazer’s) Slackbot",
           "t_en": "Ask (a Trailblazer’s) Slackbot",
           "t_es": "Ask (a Trailblazer’s) Slackbot",
@@ -185,7 +245,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Salesforce News",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Salesforce",
           "alert": false,
           "url": "https://www.salesforce.com/news/stories/ask-slackbot-transition-to-slack-tips/",
@@ -211,7 +271,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Salesforce News",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Salesforce",
           "alert": false,
           "url": "https://www.salesforce.com/news/linked-content/2026-world-tour-ny-keynote-in-under-5-minutes/",
@@ -237,7 +297,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Salesforce News",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Salesforce",
           "alert": false,
           "url": "https://www.salesforce.com/news/stories/vibe-code-with-your-crm/",
@@ -256,82 +316,46 @@
             "stock_change": null,
             "stock_comment": null
           }
-        },
-        {
-          "t": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
-          "t_en": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
-          "t_es": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
-          "s": "As companies deploy hundreds and eventually thousands of AI agents across different models and platforms, technology leaders need shared infrastructure that enables agents to understand their business and their customers, learn from every interaction",
-          "s_en": "As companies deploy hundreds and eventually thousands of AI agents across different models and platforms, technology leaders need shared infrastructure that enables agents to understand their business and their customers, learn from every interaction",
-          "s_es": "As companies deploy hundreds and eventually thousands of AI agents across different models and platforms, technology leaders need shared infrastructure that enables agents to understand their business and their customers, learn from every interaction",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "Salesforce News",
-          "dt": "2026-12-07",
-          "tag": "Salesforce",
-          "alert": false,
-          "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
-          "urls": [
-            "https://www.salesforce.com/news/stories/agent-identity-business-context/"
-          ],
-          "aud": [
-            "TA",
-            "Build",
-            "SE"
-          ],
-          "signals": {
-            "hn_comments": 25,
-            "hn_url": "https://news.ycombinator.com/item?id=46410153",
-            "reddit_posts": 0,
-            "stock": "CRM",
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "Salesforce Expands AIforce to Power a New Generation of AI Applications",
-          "t_en": "Salesforce Expands AIforce to Power a New Generation of AI Applications",
-          "t_es": "Salesforce Expands AIforce to Power a New Generation of AI Applications",
-          "s": "Salesforce enables AI-native innovators to build their own AIforce experiences using the Salesforce MCP Server and Headless Toolkit, opening new opportunities for customers, developers, and the partner ecosystem.",
-          "s_en": "Salesforce enables AI-native innovators to build their own AIforce experiences using the Salesforce MCP Server and Headless Toolkit, opening new opportunities for customers, developers, and the partner ecosystem.",
-          "s_es": "Salesforce enables AI-native innovators to build their own AIforce experiences using the Salesforce MCP Server and Headless Toolkit, opening new opportunities for customers, developers, and the partner ecosystem.",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "Salesforce News",
-          "dt": "2026-12-07",
-          "tag": "Salesforce",
-          "alert": false,
-          "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
-          "urls": [
-            "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/"
-          ],
-          "aud": [
-            "TA",
-            "Build",
-            "SE"
-          ],
-          "signals": {
-            "hn_comments": 25,
-            "hn_url": "https://news.ycombinator.com/item?id=46410153",
-            "reddit_posts": 0,
-            "stock": "CRM",
-            "stock_change": null,
-            "stock_comment": null
-          }
         }
       ]
     },
     "issues": {
       "u": "Dez/2026",
       "d": [
+        {
+          "t": "Elevated errors with ChatGPT conversations",
+          "t_en": "Elevated errors with ChatGPT conversations",
+          "t_es": "Elevated errors with ChatGPT conversations",
+          "s": "Status: ResolvedAll affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.Affected components Login (Operational) File uploads (Operational) Voice mode (Operational) Search (Operational) Conve",
+          "s_en": "Status: ResolvedAll affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.Affected components Login (Operational) File uploads (Operational) Voice mode (Operational) Search (Operational) Conve",
+          "s_es": "Status: ResolvedAll affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.Affected components Login (Operational) File uploads (Operational) Voice mode (Operational) Search (Operational) Conve",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "OpenAI Status",
+          "dt": "2026-12-08",
+          "tag": "Issue",
+          "alert": false,
+          "url": "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F",
+          "urls": [
+            "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F"
+          ],
+          "aud": [
+            "Exec",
+            "Build"
+          ],
+          "signals": {
+            "hn_comments": 2530,
+            "hn_url": "https://news.ycombinator.com/item?id=38309611",
+            "reddit_posts": 0,
+            "stock": null,
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
         {
           "t": "Intermittent errors starting and resuming Codex Cloud tasks",
           "t_en": "Intermittent errors starting and resuming Codex Cloud tasks",
@@ -346,7 +370,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Status",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.openai.com//incidents/01M917EE0Y1DMFPWYC5PNV4KP1",
@@ -372,7 +396,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Status",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.openai.com//incidents/01M9771AXPCZWVY3RR7NRE11N6",
@@ -405,7 +429,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Status",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.openai.com//incidents/01M94FTRJS73YW2AP7XEB4WSES",
@@ -438,7 +462,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Status",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.openai.com//incidents/01M944191D1M1Z7RX5S060K8Y5",
@@ -458,32 +482,6 @@
           }
         },
         {
-          "t": "Elevated error rates in the Agents API",
-          "t_en": "Elevated error rates in the Agents API",
-          "t_es": "Elevated error rates in the Agents API",
-          "s": "Status: ResolvedAll affected services are operating normally again as of 4:30 PM PST 12/4. We’re sorry for the disruption, and we appreciate your patience.Affected components Agents (Operational)",
-          "s_en": "Status: ResolvedAll affected services are operating normally again as of 4:30 PM PST 12/4. We’re sorry for the disruption, and we appreciate your patience.Affected components Agents (Operational)",
-          "s_es": "Status: ResolvedAll affected services are operating normally again as of 4:30 PM PST 12/4. We’re sorry for the disruption, and we appreciate your patience.Affected components Agents (Operational)",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "OpenAI Status",
-          "dt": "2026-12-07",
-          "tag": "Issue",
-          "alert": false,
-          "url": "https://status.openai.com//incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
-          "urls": [
-            "https://status.openai.com//incidents/01M91KSA0G2CSC3N9HSRBXSWJC"
-          ],
-          "aud": [
-            "TA"
-          ],
-          "signals": null
-        },
-        {
           "t": "Elevated errors for multiple models",
           "t_en": "Elevated errors for multiple models",
           "t_es": "Elevated errors for multiple models",
@@ -497,7 +495,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Anthropic Status",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.claude.com/incidents/ghh37vs48662",
@@ -531,7 +529,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Anthropic Status",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.claude.com/incidents/fm226sc92blq",
@@ -566,7 +564,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Anthropic Status",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.claude.com/incidents/3vbyqgnswwxq",
@@ -600,7 +598,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Anthropic Status",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.claude.com/incidents/0x1yvzkfmmxj",
@@ -634,7 +632,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Anthropic Status",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.claude.com/incidents/yl30wkjblcm6",
@@ -667,7 +665,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Langfuse Status",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.langfuse.com//incidents/01M5HYZKWQZ635R5Q126SHJ1EX",
@@ -693,7 +691,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Langfuse Status",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.langfuse.com//incidents/01M5EPTJX79TDVMB07KQV902HH",
@@ -719,7 +717,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Langfuse Status",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.langfuse.com//incidents/01M5D492RJ0NNWGAG1JFF9HZ0X",
@@ -752,7 +750,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Langfuse Status",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.langfuse.com//incidents/01M5D0AE6TJDT4W664FE4AABET",
@@ -778,7 +776,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Langfuse Status",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Issue",
           "alert": false,
           "url": "https://status.langfuse.com//incidents/01M59SQX711PHWS3C697ZQN8NH",
@@ -796,6 +794,72 @@
       "u": "Dez/2026",
       "d": [
         {
+          "t": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "t_en": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "t_es": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "s": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+          "s_en": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+          "s_es": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Google AI Blog",
+          "dt": "2026-12-08",
+          "tag": "Google",
+          "alert": false,
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "urls": [
+            "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+          ],
+          "aud": [
+            "TA"
+          ],
+          "signals": {
+            "hn_comments": 394,
+            "hn_url": "https://news.ycombinator.com/item?id=10981679",
+            "reddit_posts": 0,
+            "stock": "GOOGL",
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "t_en": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "t_es": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "s": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+          "s_en": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+          "s_es": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "Google AI Blog",
+          "dt": "2026-12-08",
+          "tag": "Google",
+          "alert": false,
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "urls": [
+            "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+          ],
+          "aud": [
+            "TA"
+          ],
+          "signals": {
+            "hn_comments": 394,
+            "hn_url": "https://news.ycombinator.com/item?id=10981679",
+            "reddit_posts": 0,
+            "stock": "GOOGL",
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
           "t": "Join Google and Kaggle’s new AI Evaluation Intensive",
           "t_en": "Join Google and Kaggle’s new AI Evaluation Intensive",
           "t_es": "Join Google and Kaggle’s new AI Evaluation Intensive",
@@ -809,7 +873,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Google AI Blog",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Google",
           "alert": false,
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -842,7 +906,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Google AI Blog",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Google",
           "alert": false,
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -875,7 +939,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Google AI Blog",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Google",
           "alert": false,
           "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
@@ -895,67 +959,100 @@
           }
         },
         {
-          "t": "3 Gemini holiday trends — and prompts to try",
-          "t_en": "3 Gemini holiday trends — and prompts to try",
-          "t_es": "3 Gemini holiday trends — and prompts to try",
-          "s": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-          "s_en": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-          "s_es": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+          "t": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+          "t_en": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+          "t_es": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+          "s": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to",
+          "s_en": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to",
+          "s_es": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to",
           "d": "",
           "d_en": "",
           "d_es": "",
           "critical": "",
           "critical_en": "",
           "critical_es": "",
-          "f": "Google AI Blog",
-          "dt": "2026-12-07",
-          "tag": "Google",
+          "f": "AWS ML Blog",
+          "dt": "2026-12-08",
+          "tag": "AWS",
           "alert": false,
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
           "urls": [
-            "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+            "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/"
           ],
           "aud": [
             "TA"
           ],
           "signals": {
-            "hn_comments": 394,
-            "hn_url": "https://news.ycombinator.com/item?id=10981679",
+            "hn_comments": 255,
+            "hn_url": "https://news.ycombinator.com/item?id=48473166",
             "reddit_posts": 0,
-            "stock": "GOOGL",
+            "stock": "AMZN",
             "stock_change": null,
             "stock_comment": null
           }
         },
         {
-          "t": "How agents are reshaping software engineering",
-          "t_en": "How agents are reshaping software engineering",
-          "t_es": "How agents are reshaping software engineering",
-          "s": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-          "s_en": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-          "s_es": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+          "t": "How CentralSquare builds and tests software with AI-driven development",
+          "t_en": "How CentralSquare builds and tests software with AI-driven development",
+          "t_es": "How CentralSquare builds and tests software with AI-driven development",
+          "s": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into re",
+          "s_en": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into re",
+          "s_es": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into re",
           "d": "",
           "d_en": "",
           "d_es": "",
           "critical": "",
           "critical_en": "",
           "critical_es": "",
-          "f": "Google AI Blog",
-          "dt": "2026-12-07",
-          "tag": "Google",
+          "f": "AWS ML Blog",
+          "dt": "2026-12-08",
+          "tag": "AWS",
           "alert": false,
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
           "urls": [
-            "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+            "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/"
           ],
           "aud": [
-            "TA"
+            "Build"
           ],
           "signals": {
-            "hn_comments": 394,
-            "hn_url": "https://news.ycombinator.com/item?id=10981679",
+            "hn_comments": 255,
+            "hn_url": "https://news.ycombinator.com/item?id=48473166",
             "reddit_posts": 0,
-            "stock": "GOOGL",
+            "stock": "AMZN",
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+          "t_en": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+          "t_es": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+          "s": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool thro",
+          "s_en": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool thro",
+          "s_es": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool thro",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "AWS ML Blog",
+          "dt": "2026-12-08",
+          "tag": "AWS",
+          "alert": false,
+          "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+          "urls": [
+            "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/"
+          ],
+          "aud": [
+            "Build"
+          ],
+          "signals": {
+            "hn_comments": 255,
+            "hn_url": "https://news.ycombinator.com/item?id=48473166",
+            "reddit_posts": 0,
+            "stock": "AMZN",
             "stock_change": null,
             "stock_comment": null
           }
@@ -974,7 +1071,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "AWS ML Blog",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "AWS",
           "alert": false,
           "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
@@ -1008,7 +1105,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "AWS ML Blog",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "AWS",
           "alert": false,
           "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
@@ -1028,113 +1125,12 @@
           }
         },
         {
-          "t": "Unify multi-service authentication for AI agents with AgentCore Gateway",
-          "t_en": "Unify multi-service authentication for AI agents with AgentCore Gateway",
-          "t_es": "Unify multi-service authentication for AI agents with AgentCore Gateway",
-          "s": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM)",
-          "s_en": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM)",
-          "s_es": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM)",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "AWS ML Blog",
-          "dt": "2026-12-07",
-          "tag": "AWS",
-          "alert": false,
-          "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
-          "urls": [
-            "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/"
-          ],
-          "aud": [
-            "TA",
-            "Build"
-          ],
-          "signals": {
-            "hn_comments": 255,
-            "hn_url": "https://news.ycombinator.com/item?id=48473166",
-            "reddit_posts": 0,
-            "stock": "AMZN",
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "How Commonwealth Bank of Australia built agentic data lineage",
-          "t_en": "How Commonwealth Bank of Australia built agentic data lineage",
-          "t_es": "How Commonwealth Bank of Australia built agentic data lineage",
-          "s": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data est",
-          "s_en": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data est",
-          "s_es": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data est",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "AWS ML Blog",
-          "dt": "2026-12-07",
-          "tag": "AWS",
-          "alert": false,
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
-          "urls": [
-            "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/"
-          ],
-          "aud": [
-            "TA"
-          ],
-          "signals": {
-            "hn_comments": 255,
-            "hn_url": "https://news.ycombinator.com/item?id=48473166",
-            "reddit_posts": 0,
-            "stock": "AMZN",
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
-          "t_en": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
-          "t_es": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
-          "s": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. T",
-          "s_en": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. T",
-          "s_es": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. T",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "AWS ML Blog",
-          "dt": "2026-12-07",
-          "tag": "AWS",
-          "alert": false,
-          "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
-          "urls": [
-            "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/"
-          ],
-          "aud": [
-            "EA",
-            "SA"
-          ],
-          "signals": {
-            "hn_comments": 255,
-            "hn_url": "https://news.ycombinator.com/item?id=48473166",
-            "reddit_posts": 0,
-            "stock": "AMZN",
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-          "t_en": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-          "t_es": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-          "s": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-          "s_en": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-          "s_es": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+          "t": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "t_en": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "t_es": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "s": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+          "s_en": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+          "s_es": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
           "d": "",
           "d_en": "",
           "d_es": "",
@@ -1142,38 +1138,12 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch AI",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Mercado",
           "alert": false,
-          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
           "urls": [
-            "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
-          ],
-          "aud": [
-            "SE"
-          ],
-          "signals": null
-        },
-        {
-          "t": "Suno wants to redefine what counts as AI-generated music with new label",
-          "t_en": "Suno wants to redefine what counts as AI-generated music with new label",
-          "t_es": "Suno wants to redefine what counts as AI-generated music with new label",
-          "s": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-          "s_en": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-          "s_es": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "TechCrunch AI",
-          "dt": "2026-12-07",
-          "tag": "Mercado",
-          "alert": false,
-          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-          "urls": [
-            "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+            "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
           ],
           "aud": [
             "TA"
@@ -1181,12 +1151,12 @@
           "signals": null
         },
         {
-          "t": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-          "t_en": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-          "t_es": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-          "s": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-          "s_en": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-          "s_es": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+          "t": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+          "t_en": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+          "t_es": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+          "s": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+          "s_en": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+          "s_es": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
           "d": "",
           "d_en": "",
           "d_es": "",
@@ -1194,45 +1164,12 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch AI",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Mercado",
           "alert": false,
-          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
           "urls": [
-            "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
-          ],
-          "aud": [
-            "TA"
-          ],
-          "signals": {
-            "hn_comments": 255,
-            "hn_url": "https://news.ycombinator.com/item?id=48473166",
-            "reddit_posts": 0,
-            "stock": "AMZN",
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "Tesla, SpaceX call off merger over disagreements on valuation",
-          "t_en": "Tesla, SpaceX call off merger over disagreements on valuation",
-          "t_es": "Tesla, SpaceX call off merger over disagreements on valuation",
-          "s": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-          "s_en": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-          "s_es": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "TechCrunch AI",
-          "dt": "2026-12-07",
-          "tag": "Mercado",
-          "alert": false,
-          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-          "urls": [
-            "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+            "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
           ],
           "aud": [
             "TA"
@@ -1240,12 +1177,12 @@
           "signals": null
         },
         {
-          "t": "Cohere updates its open source transcription model, launches a nano version",
-          "t_en": "Cohere updates its open source transcription model, launches a nano version",
-          "t_es": "Cohere updates its open source transcription model, launches a nano version",
-          "s": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-          "s_en": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-          "s_es": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+          "t": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "t_en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "t_es": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "s": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+          "s_en": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+          "s_es": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
           "d": "",
           "d_en": "",
           "d_es": "",
@@ -1253,12 +1190,78 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch AI",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Mercado",
           "alert": false,
-          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
           "urls": [
-            "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+            "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+          ],
+          "aud": [
+            "TA"
+          ],
+          "signals": {
+            "hn_comments": 298,
+            "hn_url": "https://news.ycombinator.com/item?id=50260814",
+            "reddit_posts": 0,
+            "stock": null,
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+          "t_en": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+          "t_es": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+          "s": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+          "s_en": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+          "s_es": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "TechCrunch AI",
+          "dt": "2026-12-08",
+          "tag": "Mercado",
+          "alert": false,
+          "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+          "urls": [
+            "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+          ],
+          "aud": [
+            "TA"
+          ],
+          "signals": {
+            "hn_comments": 110,
+            "hn_url": "https://news.ycombinator.com/item?id=42901897",
+            "reddit_posts": 0,
+            "stock": "ORCL",
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "t_en": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "t_es": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "s": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+          "s_en": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+          "s_es": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "TechCrunch AI",
+          "dt": "2026-12-08",
+          "tag": "Mercado",
+          "alert": false,
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "urls": [
+            "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
           ],
           "aud": [
             "TA"
@@ -1270,6 +1273,106 @@
     "rivals": {
       "u": "Dez/2026",
       "d": [
+        {
+          "t": "Scaling a coordinated response to critical vulnerabilities",
+          "t_en": "Scaling a coordinated response to critical vulnerabilities",
+          "t_es": "Scaling a coordinated response to critical vulnerabilities",
+          "s": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+          "s_en": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+          "s_es": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "OpenAI Blog",
+          "dt": "2026-12-08",
+          "tag": "OpenAI",
+          "alert": false,
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "urls": [
+            "https://openai.com/index/vulnerability-response-with-ai"
+          ],
+          "aud": [
+            "Build"
+          ],
+          "signals": {
+            "hn_comments": 2530,
+            "hn_url": "https://news.ycombinator.com/item?id=38309611",
+            "reddit_posts": 0,
+            "stock": null,
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "t_en": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "t_es": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "s": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+          "s_en": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+          "s_es": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "OpenAI Blog",
+          "dt": "2026-12-08",
+          "tag": "OpenAI",
+          "alert": false,
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "urls": [
+            "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+          ],
+          "aud": [
+            "Build"
+          ],
+          "signals": {
+            "hn_comments": 2530,
+            "hn_url": "https://news.ycombinator.com/item?id=38309611",
+            "reddit_posts": 0,
+            "stock": null,
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
+        {
+          "t": "Millennium expands access to OpenAI models and expertise",
+          "t_en": "Millennium expands access to OpenAI models and expertise",
+          "t_es": "Millennium expands access to OpenAI models and expertise",
+          "s": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+          "s_en": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+          "s_es": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+          "d": "",
+          "d_en": "",
+          "d_es": "",
+          "critical": "",
+          "critical_en": "",
+          "critical_es": "",
+          "f": "OpenAI Blog",
+          "dt": "2026-12-08",
+          "tag": "OpenAI",
+          "alert": false,
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "urls": [
+            "https://openai.com/index/millennium-expands-openai-access"
+          ],
+          "aud": [
+            "Exec",
+            "Build"
+          ],
+          "signals": {
+            "hn_comments": 2530,
+            "hn_url": "https://news.ycombinator.com/item?id=38309611",
+            "reddit_posts": 0,
+            "stock": null,
+            "stock_change": null,
+            "stock_comment": null
+          }
+        },
         {
           "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
           "t_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -1284,7 +1387,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Blog",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "OpenAI",
           "alert": false,
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -1317,7 +1420,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "OpenAI Blog",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "OpenAI",
           "alert": false,
           "url": "https://openai.com/index/expanding-ai-access-california-government",
@@ -1326,93 +1429,6 @@
           ],
           "aud": [
             "TA"
-          ],
-          "signals": {
-            "hn_comments": 2530,
-            "hn_url": "https://news.ycombinator.com/item?id=38309611",
-            "reddit_posts": 0,
-            "stock": null,
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "Sierra completes 3 months of work in 2 days with Codex",
-          "t_en": "Sierra completes 3 months of work in 2 days with Codex",
-          "t_es": "Sierra completes 3 months of work in 2 days with Codex",
-          "s": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-          "s_en": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-          "s_es": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "OpenAI Blog",
-          "dt": "2026-12-07",
-          "tag": "OpenAI",
-          "alert": false,
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-          "urls": [
-            "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-          ],
-          "aud": [
-            "TA",
-            "Build"
-          ],
-          "signals": null
-        },
-        {
-          "t": "How we measure alignment",
-          "t_en": "How we measure alignment",
-          "t_es": "How we measure alignment",
-          "s": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-          "s_en": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-          "s_es": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "OpenAI Blog",
-          "dt": "2026-12-07",
-          "tag": "OpenAI",
-          "alert": false,
-          "url": "https://openai.com/index/how-we-measure-alignment",
-          "urls": [
-            "https://openai.com/index/how-we-measure-alignment"
-          ],
-          "aud": [
-            "Build"
-          ],
-          "signals": null
-        },
-        {
-          "t": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-          "t_en": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-          "t_es": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-          "s": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-          "s_en": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-          "s_es": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "OpenAI Blog",
-          "dt": "2026-12-07",
-          "tag": "OpenAI",
-          "alert": false,
-          "url": "https://openai.com/business/customer-stories/intuit",
-          "urls": [
-            "https://openai.com/business/customer-stories/intuit"
-          ],
-          "aud": [
-            "Exec",
-            "Build"
           ],
           "signals": {
             "hn_comments": 2530,
@@ -1442,7 +1458,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch M&A",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Acquisition",
           "alert": false,
           "url": "https://techcrunch.com/2026/08/04/bending-spoons-to-buy-airtable-for-1-28b/",
@@ -1468,7 +1484,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch M&A",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Acquisition",
           "alert": false,
           "url": "https://techcrunch.com/video/musk-v-altman-is-just-getting-started/",
@@ -1501,7 +1517,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch M&A",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Acquisition",
           "alert": false,
           "url": "https://techcrunch.com/podcast/vibe-coding-meet-vibe-security/",
@@ -1534,7 +1550,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch M&A",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Acquisition",
           "alert": false,
           "url": "https://techcrunch.com/2025/01/21/mr-beast-is-reportedly-now-among-those-trying-to-buy-tiktok/",
@@ -1560,7 +1576,7 @@
           "critical_en": "",
           "critical_es": "",
           "f": "TechCrunch M&A",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Acquisition",
           "alert": false,
           "url": "https://techcrunch.com/2024/09/21/indias-oyo-acquires-motel-6-for-525m/",
@@ -1578,339 +1594,38 @@
       "u": "Dez/2026",
       "d": [
         {
-          "t": "Salesforce Agentforce at total dud for partners",
-          "t_en": "Salesforce Agentforce at total dud for partners",
-          "t_es": "Salesforce Agentforce at total dud for partners",
-          "s": "Article URL: https://www.theregister.com/saas/2026/08/21/salesforce-partners-are-not-seeing-revenue-from-agentforce-ai-platform-report-says/5291167 Comments URL: https://news.ycombinator.com/item?id=49393691 Points: 5 # Comments: 1",
-          "s_en": "Article URL: https://www.theregister.com/saas/2026/08/21/salesforce-partners-are-not-seeing-revenue-from-agentforce-ai-platform-report-says/5291167 Comments URL: https://news.ycombinator.com/item?id=49393691 Points: 5 # Comments: 1",
-          "s_es": "Article URL: https://www.theregister.com/saas/2026/08/21/salesforce-partners-are-not-seeing-revenue-from-agentforce-ai-platform-report-says/5291167 Comments URL: https://news.ycombinator.com/item?id=49393691 Points: 5 # Comments: 1",
+          "t": "I Exposed My OpenClaw Dashboard to the Internet So I Could Use It From My Phone",
+          "t_en": "I Exposed My OpenClaw Dashboard to the Internet So I Could Use It From My Phone",
+          "t_es": "I Exposed My OpenClaw Dashboard to the Internet So I Could Use It From My Phone",
+          "s": "I wanted to check on my AI assistant from my phone. It took three commands to put its control panel on the open internet. I'd moved OpenClaw onto a small VPS so it would keep working while my laptop slept. It answered me on Telegram, ran a few schedu",
+          "s_en": "I wanted to check on my AI assistant from my phone. It took three commands to put its control panel on the open internet. I'd moved OpenClaw onto a small VPS so it would keep working while my laptop slept. It answered me on Telegram, ran a few schedu",
+          "s_es": "I wanted to check on my AI assistant from my phone. It took three commands to put its control panel on the open internet. I'd moved OpenClaw onto a small VPS so it would keep working while my laptop slept. It answered me on Telegram, ran a few schedu",
           "d": "",
           "d_en": "",
           "d_es": "",
           "critical": "",
           "critical_en": "",
           "critical_es": "",
-          "f": "Hacker News",
-          "dt": "2026-12-07",
-          "tag": "HN",
+          "f": "Dev.to AI",
+          "dt": "2026-12-08",
+          "tag": "Dev.to",
           "alert": false,
-          "url": "https://www.theregister.com/saas/2026/08/21/salesforce-partners-are-not-seeing-revenue-from-agentforce-ai-platform-report-says/5291167",
+          "url": "https://dev.to/digiapex_83e73b1ca343c8ff/i-exposed-my-openclaw-dashboard-to-the-internet-so-i-could-use-it-from-my-phone-210i",
           "urls": [
-            "https://www.theregister.com/saas/2026/08/21/salesforce-partners-are-not-seeing-revenue-from-agentforce-ai-platform-report-says/5291167"
+            "https://dev.to/digiapex_83e73b1ca343c8ff/i-exposed-my-openclaw-dashboard-to-the-internet-so-i-could-use-it-from-my-phone-210i"
           ],
           "aud": [
-            "Exec",
-            "TA",
-            "SE"
-          ],
-          "signals": {
-            "hn_comments": 25,
-            "hn_url": "https://news.ycombinator.com/item?id=46410153",
-            "reddit_posts": 0,
-            "stock": "CRM",
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "Show HN: Ckg-agentforce – Salesforce AgentForce as a traversable MCP graph",
-          "t_en": "Show HN: Ckg-agentforce – Salesforce AgentForce as a traversable MCP graph",
-          "t_es": "Show HN: Ckg-agentforce – Salesforce AgentForce as a traversable MCP graph",
-          "s": "Article URL: https://github.com/Yarmoluk/ckg-agentforce Comments URL: https://news.ycombinator.com/item?id=49003795 Points: 2 # Comments: 0",
-          "s_en": "Article URL: https://github.com/Yarmoluk/ckg-agentforce Comments URL: https://news.ycombinator.com/item?id=49003795 Points: 2 # Comments: 0",
-          "s_es": "Article URL: https://github.com/Yarmoluk/ckg-agentforce Comments URL: https://news.ycombinator.com/item?id=49003795 Points: 2 # Comments: 0",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "Hacker News",
-          "dt": "2026-12-07",
-          "tag": "HN",
-          "alert": false,
-          "url": "https://github.com/Yarmoluk/ckg-agentforce",
-          "urls": [
-            "https://github.com/Yarmoluk/ckg-agentforce"
-          ],
-          "aud": [
-            "TA",
-            "SE"
-          ],
-          "signals": {
-            "hn_comments": 25,
-            "hn_url": "https://news.ycombinator.com/item?id=46410153",
-            "reddit_posts": 0,
-            "stock": "CRM",
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "Salesforce pulls back from LLMs, pivots Agentforce to deterministic automation",
-          "t_en": "Salesforce pulls back from LLMs, pivots Agentforce to deterministic automation",
-          "t_es": "Salesforce pulls back from LLMs, pivots Agentforce to deterministic automation",
-          "s": "Article URL: https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms Comments URL: https://news.ycombin",
-          "s_en": "Article URL: https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms Comments URL: https://news.ycombin",
-          "s_es": "Article URL: https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms Comments URL: https://news.ycombin",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "Hacker News",
-          "dt": "2026-12-07",
-          "tag": "HN",
-          "alert": false,
-          "url": "https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms",
-          "urls": [
-            "https://timesofindia.indiatimes.com/technology/tech-news/after-laying-off-4000-employees-and-automating-with-ai-agents-salesforce-executives-admit-we-were-more-confident-about-/articleshow/126121875.cms"
-          ],
-          "aud": [
-            "Exec",
-            "SE"
-          ],
-          "signals": {
-            "hn_comments": 25,
-            "hn_url": "https://news.ycombinator.com/item?id=46410153",
-            "reddit_posts": 0,
-            "stock": "CRM",
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "Salesforce (Agentforce) announces agreement to acquire Spindle AI",
-          "t_en": "Salesforce (Agentforce) announces agreement to acquire Spindle AI",
-          "t_es": "Salesforce (Agentforce) announces agreement to acquire Spindle AI",
-          "s": "Article URL: https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-spindle-ai/?bc=HL Comments URL: https://news.ycombinator.com/item?id=45855212 Points: 1 # Comments: 0",
-          "s_en": "Article URL: https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-spindle-ai/?bc=HL Comments URL: https://news.ycombinator.com/item?id=45855212 Points: 1 # Comments: 0",
-          "s_es": "Article URL: https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-spindle-ai/?bc=HL Comments URL: https://news.ycombinator.com/item?id=45855212 Points: 1 # Comments: 0",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "Hacker News",
-          "dt": "2026-12-07",
-          "tag": "HN",
-          "alert": false,
-          "url": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-spindle-ai/?bc=HL",
-          "urls": [
-            "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-spindle-ai/?bc=HL"
-          ],
-          "aud": [
-            "SE"
-          ],
-          "signals": {
-            "hn_comments": 25,
-            "hn_url": "https://news.ycombinator.com/item?id=46410153",
-            "reddit_posts": 0,
-            "stock": "CRM",
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "AI Prompt injection – trick Salesforce Agentforce into leaking sales",
-          "t_en": "AI Prompt injection – trick Salesforce Agentforce into leaking sales",
-          "t_es": "AI Prompt injection – trick Salesforce Agentforce into leaking sales",
-          "s": "Article URL: https://www.theregister.com/2025/09/26/salesforce_agentforce_forceleak_attack/ Comments URL: https://news.ycombinator.com/item?id=45413615 Points: 2 # Comments: 0",
-          "s_en": "Article URL: https://www.theregister.com/2025/09/26/salesforce_agentforce_forceleak_attack/ Comments URL: https://news.ycombinator.com/item?id=45413615 Points: 2 # Comments: 0",
-          "s_es": "Article URL: https://www.theregister.com/2025/09/26/salesforce_agentforce_forceleak_attack/ Comments URL: https://news.ycombinator.com/item?id=45413615 Points: 2 # Comments: 0",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "Hacker News",
-          "dt": "2026-12-07",
-          "tag": "HN",
-          "alert": false,
-          "url": "https://www.theregister.com/2025/09/26/salesforce_agentforce_forceleak_attack/",
-          "urls": [
-            "https://www.theregister.com/2025/09/26/salesforce_agentforce_forceleak_attack/"
-          ],
-          "aud": [
-            "SE"
-          ],
-          "signals": {
-            "hn_comments": 25,
-            "hn_url": "https://news.ycombinator.com/item?id=46410153",
-            "reddit_posts": 0,
-            "stock": "CRM",
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "New MCP Protocol: Bringing MCP 2026-07-28 to Claude",
-          "t_en": "New MCP Protocol: Bringing MCP 2026-07-28 to Claude",
-          "t_es": "New MCP Protocol: Bringing MCP 2026-07-28 to Claude",
-          "s": "Article URL: https://claude.com/blog/bringing-mcp-2026-07-28-to-claude Comments URL: https://news.ycombinator.com/item?id=49105807 Points: 4 # Comments: 0",
-          "s_en": "Article URL: https://claude.com/blog/bringing-mcp-2026-07-28-to-claude Comments URL: https://news.ycombinator.com/item?id=49105807 Points: 4 # Comments: 0",
-          "s_es": "Article URL: https://claude.com/blog/bringing-mcp-2026-07-28-to-claude Comments URL: https://news.ycombinator.com/item?id=49105807 Points: 4 # Comments: 0",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "Hacker News",
-          "dt": "2026-12-07",
-          "tag": "HN",
-          "alert": false,
-          "url": "https://claude.com/blog/bringing-mcp-2026-07-28-to-claude",
-          "urls": [
-            "https://claude.com/blog/bringing-mcp-2026-07-28-to-claude"
-          ],
-          "aud": [
-            "TA"
-          ],
-          "signals": {
-            "hn_comments": 298,
-            "hn_url": "https://news.ycombinator.com/item?id=50260814",
-            "reddit_posts": 0,
-            "stock": null,
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "Update on the Next MCP Protocol Release",
-          "t_en": "Update on the Next MCP Protocol Release",
-          "t_es": "Update on the Next MCP Protocol Release",
-          "s": "Article URL: http://blog.modelcontextprotocol.io/posts/2025-09-26-mcp-next-version-update/ Comments URL: https://news.ycombinator.com/item?id=45401194 Points: 5 # Comments: 1",
-          "s_en": "Article URL: http://blog.modelcontextprotocol.io/posts/2025-09-26-mcp-next-version-update/ Comments URL: https://news.ycombinator.com/item?id=45401194 Points: 5 # Comments: 1",
-          "s_es": "Article URL: http://blog.modelcontextprotocol.io/posts/2025-09-26-mcp-next-version-update/ Comments URL: https://news.ycombinator.com/item?id=45401194 Points: 5 # Comments: 1",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "Hacker News",
-          "dt": "2026-12-07",
-          "tag": "HN",
-          "alert": false,
-          "url": "http://blog.modelcontextprotocol.io/posts/2025-09-26-mcp-next-version-update/",
-          "urls": [
-            "http://blog.modelcontextprotocol.io/posts/2025-09-26-mcp-next-version-update/"
-          ],
-          "aud": [
-            "TA"
-          ],
-          "signals": {
-            "hn_comments": 5,
-            "hn_url": "https://news.ycombinator.com/item?id=46513163",
-            "reddit_posts": 0,
-            "stock": null,
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "MCP Protocol Specification",
-          "t_en": "MCP Protocol Specification",
-          "t_es": "MCP Protocol Specification",
-          "s": "Article URL: https://modelcontextprotocol.io/specification/2025-03-26 Comments URL: https://news.ycombinator.com/item?id=45332407 Points: 1 # Comments: 0",
-          "s_en": "Article URL: https://modelcontextprotocol.io/specification/2025-03-26 Comments URL: https://news.ycombinator.com/item?id=45332407 Points: 1 # Comments: 0",
-          "s_es": "Article URL: https://modelcontextprotocol.io/specification/2025-03-26 Comments URL: https://news.ycombinator.com/item?id=45332407 Points: 1 # Comments: 0",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "Hacker News",
-          "dt": "2026-12-07",
-          "tag": "HN",
-          "alert": false,
-          "url": "https://modelcontextprotocol.io/specification/2025-03-26",
-          "urls": [
-            "https://modelcontextprotocol.io/specification/2025-03-26"
-          ],
-          "aud": [
-            "TA"
-          ],
-          "signals": {
-            "hn_comments": 5,
-            "hn_url": "https://news.ycombinator.com/item?id=46513163",
-            "reddit_posts": 0,
-            "stock": null,
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "Metis OS – Unified MCP protocol for AI agent tool orchestration",
-          "t_en": "Metis OS – Unified MCP protocol for AI agent tool orchestration",
-          "t_es": "Metis OS – Unified MCP protocol for AI agent tool orchestration",
-          "s": "Article URL: https://github.com/metisos/metisos_agentV1 Comments URL: https://news.ycombinator.com/item?id=44670752 Points: 2 # Comments: 1",
-          "s_en": "Article URL: https://github.com/metisos/metisos_agentV1 Comments URL: https://news.ycombinator.com/item?id=44670752 Points: 2 # Comments: 1",
-          "s_es": "Article URL: https://github.com/metisos/metisos_agentV1 Comments URL: https://news.ycombinator.com/item?id=44670752 Points: 2 # Comments: 1",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "Hacker News",
-          "dt": "2026-12-07",
-          "tag": "HN",
-          "alert": false,
-          "url": "https://github.com/metisos/metisos_agentV1",
-          "urls": [
-            "https://github.com/metisos/metisos_agentV1"
-          ],
-          "aud": [
-            "TA"
-          ],
-          "signals": {
-            "hn_comments": 5,
-            "hn_url": "https://news.ycombinator.com/item?id=46513163",
-            "reddit_posts": 0,
-            "stock": null,
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "The AI Agent Enterprise Revolution: Building the Missing Context Layer",
-          "t_en": "The AI Agent Enterprise Revolution: Building the Missing Context Layer",
-          "t_es": "The AI Agent Enterprise Revolution: Building the Missing Context Layer",
-          "s": "Article URL: https://samelogic.com/blog/the-ai-agent-enterprise-revolution-building-the-missing-context-layer Comments URL: https://news.ycombinator.com/item?id=43506508 Points: 2 # Comments: 0",
-          "s_en": "Article URL: https://samelogic.com/blog/the-ai-agent-enterprise-revolution-building-the-missing-context-layer Comments URL: https://news.ycombinator.com/item?id=43506508 Points: 2 # Comments: 0",
-          "s_es": "Article URL: https://samelogic.com/blog/the-ai-agent-enterprise-revolution-building-the-missing-context-layer Comments URL: https://news.ycombinator.com/item?id=43506508 Points: 2 # Comments: 0",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "Hacker News",
-          "dt": "2026-12-07",
-          "tag": "HN",
-          "alert": false,
-          "url": "https://samelogic.com/blog/the-ai-agent-enterprise-revolution-building-the-missing-context-layer",
-          "urls": [
-            "https://samelogic.com/blog/the-ai-agent-enterprise-revolution-building-the-missing-context-layer"
-          ],
-          "aud": [
-            "Build"
+            "Exec"
           ],
           "signals": null
         },
         {
-          "t": "AI Detector Fallibility: Why Technical Accuracy is Never Guaranteed",
-          "t_en": "AI Detector Fallibility: Why Technical Accuracy is Never Guaranteed",
-          "t_es": "AI Detector Fallibility: Why Technical Accuracy is Never Guaranteed",
-          "s": "The Detection Dilemma Can you actually trust an AI detector to police your content without destroying your user experience? If you're building systems that treat a detection score as an absolute truth, you're architecting for failure. Today, we're br",
-          "s_en": "The Detection Dilemma Can you actually trust an AI detector to police your content without destroying your user experience? If you're building systems that treat a detection score as an absolute truth, you're architecting for failure. Today, we're br",
-          "s_es": "The Detection Dilemma Can you actually trust an AI detector to police your content without destroying your user experience? If you're building systems that treat a detection score as an absolute truth, you're architecting for failure. Today, we're br",
+          "t": "Writing FAQ pages that AI engines quote: AI tool companies in Vietnam",
+          "t_en": "Writing FAQ pages that AI engines quote: AI tool companies in Vietnam",
+          "t_es": "Writing FAQ pages that AI engines quote: AI tool companies in Vietnam",
+          "s": "Here is a working checklist on GEO and AI search for AI tool companies. It reflects what we see when companies expand into Vietnam in 2026. Build a prompt set before you change anything Write 25 to 40 prompts a buyer in Vietnam might ask: category qu",
+          "s_en": "Here is a working checklist on GEO and AI search for AI tool companies. It reflects what we see when companies expand into Vietnam in 2026. Build a prompt set before you change anything Write 25 to 40 prompts a buyer in Vietnam might ask: category qu",
+          "s_es": "Here is a working checklist on GEO and AI search for AI tool companies. It reflects what we see when companies expand into Vietnam in 2026. Build a prompt set before you change anything Write 25 to 40 prompts a buyer in Vietnam might ask: category qu",
           "d": "",
           "d_en": "",
           "d_es": "",
@@ -1918,33 +1633,32 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Dev.to AI",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Dev.to",
           "alert": false,
-          "url": "https://dev.to/claudecraftai/ai-detector-fallibility-why-technical-accuracy-is-never-guaranteed-2alc",
+          "url": "https://dev.to/pandawm/writing-faq-pages-that-ai-engines-quote-ai-tool-companies-in-vietnam-15ki",
           "urls": [
-            "https://dev.to/claudecraftai/ai-detector-fallibility-why-technical-accuracy-is-never-guaranteed-2alc"
+            "https://dev.to/pandawm/writing-faq-pages-that-ai-engines-quote-ai-tool-companies-in-vietnam-15ki"
           ],
           "aud": [
-            "Exec",
             "Build"
           ],
           "signals": {
-            "hn_comments": 298,
-            "hn_url": "https://news.ycombinator.com/item?id=50260814",
+            "hn_comments": 25,
+            "hn_url": "https://news.ycombinator.com/item?id=46410153",
             "reddit_posts": 0,
-            "stock": null,
+            "stock": "CRM",
             "stock_change": null,
             "stock_comment": null
           }
         },
         {
-          "t": "Pricing is where a single AI answer is most likely to split from the panel",
-          "t_en": "Pricing is where a single AI answer is most likely to split from the panel",
-          "t_es": "Pricing is where a single AI answer is most likely to split from the panel",
-          "s": "Pricing is the decision founders ask an AI about most casually — and, in our study, one of the categories where a single answer was most likely to hide a split. We sent the same 24 questions, unchanged, to five mid-tier models — GPT, Claude, Gemini, ",
-          "s_en": "Pricing is the decision founders ask an AI about most casually — and, in our study, one of the categories where a single answer was most likely to hide a split. We sent the same 24 questions, unchanged, to five mid-tier models — GPT, Claude, Gemini, ",
-          "s_es": "Pricing is the decision founders ask an AI about most casually — and, in our study, one of the categories where a single answer was most likely to hide a split. We sent the same 24 questions, unchanged, to five mid-tier models — GPT, Claude, Gemini, ",
+          "t": "Stock Ticker News API for AI Agents: Latest Company News by Ticker (NVDA, AAPL)",
+          "t_en": "Stock Ticker News API for AI Agents: Latest Company News by Ticker (NVDA, AAPL)",
+          "t_es": "Stock Ticker News API for AI Agents: Latest Company News by Ticker (NVDA, AAPL)",
+          "s": "A lot of finance agents need the same small thing: \"what is the latest news on NVDA?\" or \"anything new on Apple since yesterday?\". A research assistant writes a morning brief for a watchlist. A trading-journal bot attaches the headlines from the day ",
+          "s_en": "A lot of finance agents need the same small thing: \"what is the latest news on NVDA?\" or \"anything new on Apple since yesterday?\". A research assistant writes a morning brief for a watchlist. A trading-journal bot attaches the headlines from the day ",
+          "s_es": "A lot of finance agents need the same small thing: \"what is the latest news on NVDA?\" or \"anything new on Apple since yesterday?\". A research assistant writes a morning brief for a watchlist. A trading-journal bot attaches the headlines from the day ",
           "d": "",
           "d_en": "",
           "d_es": "",
@@ -1952,58 +1666,25 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Dev.to AI",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Dev.to",
           "alert": false,
-          "url": "https://dev.to/getmultio/pricing-is-where-a-single-ai-answer-is-most-likely-to-split-from-the-panel-1p8k",
+          "url": "https://dev.to/agentsearchhq/stock-ticker-news-api-for-ai-agents-latest-company-news-by-ticker-nvda-aapl-179c",
           "urls": [
-            "https://dev.to/getmultio/pricing-is-where-a-single-ai-answer-is-most-likely-to-split-from-the-panel-1p8k"
+            "https://dev.to/agentsearchhq/stock-ticker-news-api-for-ai-agents-latest-company-news-by-ticker-nvda-aapl-179c"
           ],
           "aud": [
-            "TA"
-          ],
-          "signals": {
-            "hn_comments": 394,
-            "hn_url": "https://news.ycombinator.com/item?id=10981679",
-            "reddit_posts": 0,
-            "stock": "GOOGL",
-            "stock_change": null,
-            "stock_comment": null
-          }
-        },
-        {
-          "t": "Day to Night Video Generator: Read the Photo by Its Light Sources Before You Pick One",
-          "t_en": "Day to Night Video Generator: Read the Photo by Its Light Sources Before You Pick One",
-          "t_es": "Day to Night Video Generator: Read the Photo by Its Light Sources Before You Pick One",
-          "s": "A day to night video generator takes one daytime photo and turns it into a short clip in which the scene slides into night: the sky darkens, windows start to glow, lamps and signs light up. It is a simple effect to trigger, but the result depends hea",
-          "s_en": "A day to night video generator takes one daytime photo and turns it into a short clip in which the scene slides into night: the sky darkens, windows start to glow, lamps and signs light up. It is a simple effect to trigger, but the result depends hea",
-          "s_es": "A day to night video generator takes one daytime photo and turns it into a short clip in which the scene slides into night: the sky darkens, windows start to glow, lamps and signs light up. It is a simple effect to trigger, but the result depends hea",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "Dev.to AI",
-          "dt": "2026-12-07",
-          "tag": "Dev.to",
-          "alert": false,
-          "url": "https://dev.to/jay_videopudding/day-to-night-video-generator-read-the-photo-by-its-light-sources-before-you-pick-one-26d1",
-          "urls": [
-            "https://dev.to/jay_videopudding/day-to-night-video-generator-read-the-photo-by-its-light-sources-before-you-pick-one-26d1"
-          ],
-          "aud": [
-            "Build"
+            "Exec"
           ],
           "signals": null
         },
         {
-          "t": "Taku OS puts the AI agent inside Android. I read the repo to see what's real.",
-          "t_en": "Taku OS puts the AI agent inside Android. I read the repo to see what's real.",
-          "t_es": "Taku OS puts the AI agent inside Android. I read the repo to see what's real.",
-          "s": "Taku AI published Building Taku OS: Hacking the Operating System for the AI Era, about an Android-based OS where the AI agent works at the system level. Here is what I found when I read it next to the code on GitHub. Taku OS is an open-source (Apache",
-          "s_en": "Taku AI published Building Taku OS: Hacking the Operating System for the AI Era, about an Android-based OS where the AI agent works at the system level. Here is what I found when I read it next to the code on GitHub. Taku OS is an open-source (Apache",
-          "s_es": "Taku AI published Building Taku OS: Hacking the Operating System for the AI Era, about an Android-based OS where the AI agent works at the system level. Here is what I found when I read it next to the code on GitHub. Taku OS is an open-source (Apache",
+          "t": "Boosting Domain Authority with Ethical Local Link Building Savannah",
+          "t_en": "Boosting Domain Authority with Ethical Local Link Building Savannah",
+          "t_es": "Boosting Domain Authority with Ethical Local Link Building Savannah",
+          "s": "Building a technically sound website and optimizing your Google Business Profile establishes the foundation for local search, yet backlinks remain the decisive factor that separates page-one leaders from buried listings. Across Chatham County—whether",
+          "s_en": "Building a technically sound website and optimizing your Google Business Profile establishes the foundation for local search, yet backlinks remain the decisive factor that separates page-one leaders from buried listings. Across Chatham County—whether",
+          "s_es": "Building a technically sound website and optimizing your Google Business Profile establishes the foundation for local search, yet backlinks remain the decisive factor that separates page-one leaders from buried listings. Across Chatham County—whether",
           "d": "",
           "d_en": "",
           "d_es": "",
@@ -2011,41 +1692,16 @@
           "critical_en": "",
           "critical_es": "",
           "f": "Dev.to AI",
-          "dt": "2026-12-07",
+          "dt": "2026-12-08",
           "tag": "Dev.to",
           "alert": false,
-          "url": "https://dev.to/vousmeevoyez/taku-os-puts-the-ai-agent-inside-android-i-read-the-repo-to-see-whats-real-2ip7",
+          "url": "https://dev.to/smith_johnson_bb8583c7515/boosting-domain-authority-with-ethical-local-link-building-savannah-2hid",
           "urls": [
-            "https://dev.to/vousmeevoyez/taku-os-puts-the-ai-agent-inside-android-i-read-the-repo-to-see-whats-real-2ip7"
+            "https://dev.to/smith_johnson_bb8583c7515/boosting-domain-authority-with-ethical-local-link-building-savannah-2hid"
           ],
           "aud": [
             "Exec",
-            "Build"
-          ],
-          "signals": null
-        },
-        {
-          "t": "AI Daily Digest December 8, 2026: ChatGPT Wallet, Gemini Robotics 2.5, Open Routing Mainstream",
-          "t_en": "AI Daily Digest December 8, 2026: ChatGPT Wallet, Gemini Robotics 2.5, Open Routing Mainstream",
-          "t_es": "AI Daily Digest December 8, 2026: ChatGPT Wallet, Gemini Robotics 2.5, Open Routing Mainstream",
-          "s": "Seven stories from the past 24 hours: an agent that can now pay for things without ever seeing your card number, a robot model that learned to tie a bow tie, and an infrastructure deal that quietly rewires how open-weight models get served. Number 4 ",
-          "s_en": "Seven stories from the past 24 hours: an agent that can now pay for things without ever seeing your card number, a robot model that learned to tie a bow tie, and an infrastructure deal that quietly rewires how open-weight models get served. Number 4 ",
-          "s_es": "Seven stories from the past 24 hours: an agent that can now pay for things without ever seeing your card number, a robot model that learned to tie a bow tie, and an infrastructure deal that quietly rewires how open-weight models get served. Number 4 ",
-          "d": "",
-          "d_en": "",
-          "d_es": "",
-          "critical": "",
-          "critical_en": "",
-          "critical_es": "",
-          "f": "Dev.to AI",
-          "dt": "2026-12-07",
-          "tag": "Dev.to",
-          "alert": false,
-          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-8-2026-chatgpt-wallet-gemini-robotics-25-open-routing-mainstream-57fh",
-          "urls": [
-            "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-8-2026-chatgpt-wallet-gemini-robotics-25-open-routing-mainstream-57fh"
-          ],
-          "aud": [
+            "Build",
             "SE"
           ],
           "signals": {
@@ -2082,7 +1738,6 @@
       "Mercado",
       "OpenAI",
       "Acquisition",
-      "HN",
       "Dev.to"
     ],
     "hold": [
@@ -2097,50 +1752,50 @@
       "ticker": "CRM",
       "name": "Salesforce",
       "sector": "Enterprise SaaS",
-      "price": "$180.21",
-      "change": -6.9
+      "price": "$183.33",
+      "change": -5.74
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft",
       "sector": "Cloud / AI",
-      "price": "$458.57",
-      "change": -5.88
+      "price": "$476.88",
+      "change": 0.3
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet / Google",
       "sector": "Cloud / AI",
-      "price": "$287.75",
-      "change": -2.51
+      "price": "$284.55",
+      "change": -5.14
     },
     {
       "ticker": "AMZN",
       "name": "Amazon / AWS",
       "sector": "Cloud / AI",
-      "price": "$255.26",
-      "change": -1.34
+      "price": "$259.43",
+      "change": -1.16
     },
     {
       "ticker": "NOW",
       "name": "ServiceNow",
       "sector": "Enterprise AI Workflow",
-      "price": "$83.49",
-      "change": -7.93
+      "price": "$86.15",
+      "change": -4.89
     },
     {
       "ticker": "SAP",
       "name": "SAP SE",
       "sector": "Enterprise ERP / AI",
-      "price": "$205.39",
-      "change": -0.84
+      "price": "$209.11",
+      "change": 1.74
     },
     {
       "ticker": "ORCL",
       "name": "Oracle Corporation",
       "sector": "Cloud / Database / AI",
-      "price": "$94.80",
-      "change": -14.16
+      "price": "$97.20",
+      "change": -11.01
     }
   ],
   "acquisitions": {
@@ -2160,7 +1815,7 @@
         "critical_en": "",
         "critical_es": "",
         "f": "TechCrunch M&A",
-        "dt": "2026-12-07",
+        "dt": "2026-12-08",
         "tag": "Acquisition",
         "alert": false,
         "url": "https://techcrunch.com/2026/08/04/bending-spoons-to-buy-airtable-for-1-28b/",
@@ -2188,7 +1843,7 @@
         "critical_en": "",
         "critical_es": "",
         "f": "TechCrunch M&A",
-        "dt": "2026-12-07",
+        "dt": "2026-12-08",
         "tag": "Acquisition",
         "alert": false,
         "url": "https://techcrunch.com/video/musk-v-altman-is-just-getting-started/",
@@ -2216,7 +1871,7 @@
         "critical_en": "",
         "critical_es": "",
         "f": "TechCrunch M&A",
-        "dt": "2026-12-07",
+        "dt": "2026-12-08",
         "tag": "Acquisition",
         "alert": false,
         "url": "https://techcrunch.com/podcast/vibe-coding-meet-vibe-security/",
@@ -2244,7 +1899,7 @@
         "critical_en": "",
         "critical_es": "",
         "f": "TechCrunch M&A",
-        "dt": "2026-12-07",
+        "dt": "2026-12-08",
         "tag": "Acquisition",
         "alert": false,
         "url": "https://techcrunch.com/2025/01/21/mr-beast-is-reportedly-now-among-those-trying-to-buy-tiktok/",
@@ -2272,7 +1927,7 @@
         "critical_en": "",
         "critical_es": "",
         "f": "TechCrunch M&A",
-        "dt": "2026-12-07",
+        "dt": "2026-12-08",
         "tag": "Acquisition",
         "alert": false,
         "url": "https://techcrunch.com/2024/09/21/indias-oyo-acquires-motel-6-for-525m/",
